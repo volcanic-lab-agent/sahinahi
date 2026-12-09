@@ -1,0 +1,79 @@
+[
+  {
+    "id": "kantara-chapter-1",
+    "title": "Kantara: Chapter 1",
+    "type": "movie",
+    "language": "Kannada",
+    "year": 2025,
+    "release": "2025-10-02",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Drama"
+    ],
+    "director": "Rishab Shetty",
+    "cast": [
+      "Rishab Shetty",
+      "Rukmini Vasanth",
+      "Jayaram",
+      "Gulshan Devaiah"
+    ],
+    "runtime": "2h 49m",
+    "synopsis": "In a mythic coastal past, a fearless tribal leader defends his people and their sacred forest from a scheming kingdom.",
+    "reception": "positive",
+    "audience": "acclaimed",
+    "receptionNote": "Second-highest-grossing Kannada film ever; about Rs 850 crore worldwide; RT 82%"
+  },
+  {
+    "id": "lokah-chapter-1",
+    "title": "Lokah Chapter 1: Chandra",
+    "type": "movie",
+    "language": "Malayalam",
+    "year": 2025,
+    "release": "2025-08-28",
+    "genres": [
+      "Superhero",
+      "Fantasy",
+      "Action"
+    ],
+    "director": "Dominic Arun",
+    "cast": [
+      "Kalyani Priyadarshan",
+      "Naslen",
+      "Sandy",
+      "Chandu Salim Kumar"
+    ],
+    "runtime": "2h 30m",
+    "synopsis": "In Bengaluru, a mysterious woman with folklore-rooted powers hides her nature while a curious neighbour uncovers her secret.",
+    "reception": "positive",
+    "audience": "acclaimed",
+    "receptionNote": "Highest-grossing Malayalam film of 2025; IMDb 7.6; RT 95%"
+  },
+  {
+    "id": "saiyaara",
+    "title": "Saiyaara",
+    "type": "movie",
+    "language": "Hindi",
+    "year": 2025,
+    "release": "2025-07-18",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Musical"
+    ],
+    "director": "Mohit Suri",
+    "cast": [
+      "Ahaan Panday",
+      "Aneet Padda",
+      "Varun Badola",
+      "Rajesh Kumar",
+      "Geeta Agarwal Sharma",
+      "Alam Khan"
+    ],
+    "runtime": "2h 36m",
+    "synopsis": "A troubled young musician and a gifted lyricist fall in love while her health quietly threatens their future.",
+    "reception": "mixed",
+    "audience": "acclaimed",
+    "receptionNote": "Debut leads; about Rs 579 crore worldwide on Rs 45 crore budget"
+  }
+]

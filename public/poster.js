@@ -1,84 +1,140 @@
-// Generated typographic posters: original art driven by poster.bg / poster.fg / poster.motif and the title text.
+// Generated "masala pop" posters: original art driven by poster.bg / poster.fg / poster.motif plus a hash of the title,
+// so titles that share a seed palette still get different hue, accent, gradient, motif and mirroring.
 import { esc } from './util.js';
 
-function hash(s) { let h = 2166136261; for (const c of s) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
+function hash(s) { let h = 2166136261; for (const c of String(s)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
 function rng(seed) { return () => { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; return seed / 4294967296; }; }
 const f1 = (n) => (+n).toFixed(1);
 let uid = 0;
 
-const P = 196; // art area height (title block below)
-const C = (x, y, r, f, o) => `<circle cx="${f1(x)}" cy="${f1(y)}" r="${f1(r)}" fill="${f}"${o ? ` opacity="${o}"` : ''}/>`;
+// ---- colour helpers ----
+function toHsl(hex) {
+  const m = /^#?([0-9a-f]{6})$/i.exec(hex || ''); if (!m) return [270, 0.5, 0.2];
+  const n = parseInt(m[1], 16), r = (n >> 16) / 255, g = ((n >> 8) & 255) / 255, b = (n & 255) / 255;
+  const mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, d = mx - mn;
+  if (!d) return [0, 0, l];
+  const s = d / (1 - Math.abs(2 * l - 1));
+  let h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
+  return [(h * 60 + 360) % 360, s, l];
+}
+const hsl = (h, s, l) => `hsl(${f1(((h % 360) + 360) % 360)} ${f1(Math.min(1, Math.max(0, s)) * 100)}% ${f1(Math.min(1, Math.max(0, l)) * 100)}%)`;
+const ACCENTS = ['#FF3D8B', '#18E0C5', '#FFC53D', '#B9A3FF', '#FF7A3D', '#7FF5A8', '#FF7AB0'];
 
+const C = (x, y, r, f, o) => `<circle cx="${f1(x)}" cy="${f1(y)}" r="${f1(r)}" fill="${f}"${o != null ? ` opacity="${o}"` : ''}/>`;
+
+// Each motif draws in a 200x300 box; the lower part is faded under the title block.
 const MOTIFS = [
-  // 0 sunburst
-  (bg, fg, r) => {
-    const cx = 60 + r() * 80, cy = 90 + r() * 40, n = 20 + 4 * Math.floor(r() * 3); let m = '';
-    for (let i = 0; i < n; i += 2) {
-      const a = (i / n) * 6.2832, b = ((i + 1) / n) * 6.2832;
-      m += `<path d="M${f1(cx)} ${f1(cy)}L${f1(cx + 300 * Math.cos(a))} ${f1(cy + 300 * Math.sin(a))}L${f1(cx + 300 * Math.cos(b))} ${f1(cy + 300 * Math.sin(b))}Z" fill="${fg}" opacity=".28"/>`;
-    }
-    return m + C(cx, cy, 42, fg) + C(cx, cy, 29, bg) + C(cx, cy, 15, fg);
+  (A, F, B2, r) => { // 0 sunburst
+    const cx = 50 + r() * 100, cy = 80 + r() * 50; let m = '';
+    for (let k = 0; k < 18; k++) { const a1 = k * 0.349, a2 = a1 + 0.175; m += `<path d="M${f1(cx)} ${f1(cy)}L${f1(cx + 400 * Math.cos(a1))} ${f1(cy + 400 * Math.sin(a1))}L${f1(cx + 400 * Math.cos(a2))} ${f1(cy + 400 * Math.sin(a2))}z" fill="${A}" opacity=".3"/>`; }
+    return m + C(cx, cy, 40, A) + C(cx, cy, 28, B2, '.55') + C(cx, cy, 12, F);
   },
-  // 1 descending rings
-  (bg, fg, r) => {
-    const cx = 80 + r() * 40; let m = '';
-    for (let k = 0; k < 8; k++) m += `<ellipse cx="${f1(cx)}" cy="${26 + k * 20}" rx="${96 - k * 11}" ry="${f1(22 - k * 1.6)}" fill="none" stroke="${fg}" stroke-width="${f1(2.6 - k * 0.2)}" opacity="${f1(0.95 - k * 0.08)}"/>`;
-    return m + C(cx, 180, 5, fg) + `<path d="M${f1(cx)} 0V175" stroke="${fg}" stroke-width="1.2" stroke-dasharray="3 4" opacity=".7"/>`;
-  },
-  // 2 nested arches
-  (bg, fg, r) => {
-    const s = 0.85 + r() * 0.3;
-    return `<g transform="translate(100 ${P}) scale(${f1(s)}) translate(-100 -${P})"><path d="M30 ${P}V100A70 70 0 0 1 170 100V${P}Z" fill="${fg}"/><path d="M52 ${P}V108A48 48 0 0 1 148 108V${P}Z" fill="${bg}"/><path d="M68 ${P}V116A32 32 0 0 1 132 116V${P}Z" fill="${fg}" opacity=".55"/></g>` +
-      C(40 + r() * 120, 30 + r() * 20, 7, fg) + `<path d="M0 ${P - 14}H200" stroke="${fg}" stroke-width="1" opacity=".5"/>`;
-  },
-  // 3 stacked diamonds + bunting
-  (bg, fg, r) => {
-    let m = ''; const cy = 96 + r() * 14;
-    [84, 64, 46, 30, 16].forEach((s, i) => { m += `<rect x="${100 - s}" y="${f1(cy - s)}" width="${s * 2}" height="${s * 2}" transform="rotate(45 100 ${f1(cy)})" fill="${i % 2 ? bg : fg}" opacity="${i % 2 ? 1 : 0.9}"/>`; });
-    for (let i = 0; i < 10; i++) m += `<path d="M${i * 22} 0l11 14l11-14z" fill="${fg}" opacity=".45"/>`;
+  (A, F, B2, r) => { // 1 concentric rings off-corner
+    const cx = 130 + r() * 50, cy = 40 + r() * 50; let m = '';
+    for (let rr = 160; rr > 8; rr -= 18) m += `<circle cx="${f1(cx)}" cy="${f1(cy)}" r="${rr}" fill="none" stroke="${A}" stroke-width="7" opacity="${f1(0.15 + (160 - rr) / 290)}"/>`;
     return m;
   },
-  // 4 rising bars with a line
-  (bg, fg, r) => {
-    let m = ''; const pts = [];
-    for (let i = 0; i < 10; i++) {
-      const h = 26 + i * 12 + r() * 30 - (r() < 0.15 ? 50 : 0);
-      m += `<rect x="${i * 20 + 3}" y="${f1(P - h)}" width="14" height="${f1(h)}" fill="${fg}" opacity="${f1(0.25 + i * 0.05)}"/>`;
-      pts.push(`${i * 20 + 10},${f1(P - h - 8)}`);
-    }
-    for (let y = 30; y < P; y += 30) m += `<path d="M0 ${y}H200" stroke="${fg}" stroke-width=".5" opacity=".3"/>`;
-    return m + `<polyline points="${pts.join(' ')}" fill="none" stroke="${fg}" stroke-width="2.2"/>`;
+  (A, F, B2, r) => { // 2 diagonal bands + pill
+    let m = ''; const rot = 20 + r() * 25;
+    for (let k = -4; k < 10; k++) m += `<rect x="${k * 34}" y="-80" width="14" height="460" fill="${A}" opacity=".32" transform="rotate(${f1(rot)} 100 150)"/>`;
+    return m + `<rect x="${f1(20 + r() * 20)}" y="40" width="150" height="110" rx="55" fill="${B2}" opacity=".6"/>` + C(60 + r() * 80, 95, 16, F, '.9');
   },
-  // 5 waves + moon
-  (bg, fg, r) => {
+  (A, F, B2, r) => { // 3 halftone dots
+    let m = ''; const fx = 40 + r() * 120, fy = 40 + r() * 60;
+    for (let y = 10; y < 230; y += 15) for (let x = 8 + ((y / 15) % 2) * 7; x < 200; x += 15) {
+      const rad = Math.max(0.6, 6.2 - Math.hypot(x - fx, y - fy) / 26); m += C(x, y, rad, A);
+    }
+    return m;
+  },
+  (A, F, B2) => { // 4 temple arches
     let m = '';
-    for (let i = 0; i < 9; i++) m += `<path d="M-10 ${50 + i * 17}q25 -12 50 0t50 0t50 0t50 0t50 0" stroke="${fg}" stroke-width="1.6" fill="none" opacity="${f1(0.2 + i * 0.08)}"/>`;
-    const mx = 50 + r() * 100;
-    m += C(mx, 40, 22, fg) + C(mx + 10, 34, 19, bg);
-    for (let i = 0; i < 14; i++) m += C(r() * 190 + 5, r() * 40 + 4, r() * 1.2 + 0.4, fg, '.7');
+    for (let k = 0; k < 4; k++) { const w = 170 - k * 38, x = 100 - w / 2, y = 30 + k * 26; m += `<path d="M${x} 250V${y + w / 2}A${w / 2} ${w / 2} 0 0 1 ${x + w} ${y + w / 2}V250z" fill="${k % 2 ? B2 : A}" opacity="${k % 2 ? 0.9 : 0.78}"/>`; }
+    return m + C(100, 22, 6, F);
+  },
+  (A, F, B2, r) => { // 5 waves + moon
+    let m = '';
+    for (let k = 0; k < 9; k++) m += `<path d="M-10 ${60 + k * 20}q27 -16 55 0t55 0t55 0t55 0" fill="none" stroke="${A}" stroke-width="5" stroke-linecap="round" opacity="${f1(0.25 + k * 0.07)}"/>`;
+    const mx = 40 + r() * 120;
+    m += C(mx, 38, 22, F) + C(mx + 10, 32, 19, B2);
+    for (let i = 0; i < 12; i++) m += C(r() * 190 + 5, r() * 40 + 4, r() * 1.3 + 0.4, F, '.75');
+    return m;
+  },
+  (A, F, B2, r, t) => { // 6 giant outlined initial
+    const ch = (String(t.title).replace(/[^A-Za-z0-9]/g, '').slice(0, 1) || 'S');
+    return `<text x="${f1(-10 + r() * 20)}" y="225" font-family="Bricolage Grotesque,Baloo 2,sans-serif" font-weight="800" font-size="280" fill="none" stroke="${A}" stroke-width="4" opacity=".85">${esc(ch)}</text>` + C(150 + r() * 25, 50, 20, F, '.9');
+  },
+  (A, F, B2, r) => { // 7 rounded tiles
+    let m = ''; const off = r() < 0.5 ? 0 : 1;
+    for (let y = 0; y < 230; y += 40) for (let x = 0; x < 200; x += 40) if (((x + y) / 40 + off) % 2 === 0)
+      m += `<rect x="${x + 4}" y="${y + 4}" width="32" height="32" rx="${(x / 40) % 3 === 0 ? 16 : 8}" fill="${A}" opacity=".5"/>`;
+    return m;
+  },
+  (A, F, B2, r) => { // 8 rangoli petals
+    let m = ''; const cx = 70 + r() * 60, cy = 100;
+    for (let k = 0; k < 12; k++) m += `<ellipse cx="${f1(cx)}" cy="${cy - 52}" rx="13" ry="40" fill="${k % 2 ? A : F}" opacity="${k % 2 ? 0.85 : 0.35}" transform="rotate(${k * 30} ${f1(cx)} ${cy})"/>`;
+    return m + C(cx, cy, 18, B2) + C(cx, cy, 8, A);
+  },
+  (A, F) => { // 9 zigzag stack
+    let m = '';
+    for (let k = 0; k < 8; k++) { const y = 18 + k * 27; let d = `M-10 ${y}`; for (let x = -10; x <= 210; x += 20) d += `L${x + 10} ${y + ((x / 20) % 2 ? -11 : 11)}`;
+      m += `<path d="${d}" fill="none" stroke="${k % 2 ? F : A}" stroke-width="6" stroke-linejoin="round" opacity="${k % 2 ? 0.25 : 0.7}"/>`; }
     return m;
   },
 ];
 
-export function poster(t, { label = false } = {}) {
-  const { bg = '#333', fg = '#eee', motif = 0 } = t.poster || {};
-  const h = hash(t.id || t.title);
-  const r = rng(h);
-  const art = (MOTIFS[motif % MOTIFS.length] || MOTIFS[0])(bg, fg, r);
-  const up = (h >> 3) % 2 === 0; // sans caps or serif, varied per title
+const ICON_FILM = '<rect x="0" y="1" width="12" height="10" rx="2" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M3.5 1v10M8.5 1v10" stroke="#fff" stroke-width="1.6"/>';
+const ICON_TV = '<rect x="0" y="3" width="12" height="8.5" rx="2" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M3.5 .5L6 3l2.5-2.5" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>';
+
+// Splits a title into lines of at most maxC characters (keeps whole words).
+function wrap(text, maxC) {
+  const lines = [];
+  for (const w of String(text).split(/\s+/)) { const L = lines[lines.length - 1]; if (L && (L + ' ' + w).length <= maxC) lines[lines.length - 1] = L + ' ' + w; else lines.push(w); }
+  return lines;
+}
+
+export function poster(t, { label = false, director = t.director } = {}) {
+  const { bg = '#341458', fg = '#FFF5E8', motif = 0 } = t.poster || {};
+  const h = hash(t.id || t.title), r = rng(h);
+  // palette: seed bg hue-shifted and saturated per title, a pop accent picked by hash, seed fg for type
+  const [bh, bs, bl] = toHsl(bg);
+  const shift = ((h % 9) - 4) * 8;
+  const c1 = hsl(bh + shift, bs * 1.35 + 0.1, Math.max(0.24, bl + 0.06));
+  const c2 = hsl(bh + shift + ((h >>> 4) % 2 ? 40 : -40), bs * 1.2 + 0.1, bl * 0.55);
+  const A = ACCENTS[(h >>> 6) % ACCENTS.length];
+  const [fh, fsat, fl] = toHsl(fg);
+  const F = hsl(fh, fsat, Math.max(fl, 0.7)); // keep title type light on the dark fade
+  const mi = (motif * 3 + ((h >>> 9) % 10)) % MOTIFS.length;
+  const id = 'pp' + ++uid;
+  const ang = (h >>> 11) % 4; // gradient direction
+  const g = [['0', '0', '.6', '1'], ['1', '0', '.3', '1'], ['0', '1', '1', '0'], ['.5', '0', '.5', '1']][ang];
+  const art = MOTIFS[mi](A, F, c2, r, t);
+  const mirror = (h >>> 5) % 2 ? ' transform="translate(200 0) scale(-1 1)"' : '';
+
+  // title block (bottom up): credit line, then title lines
   const [main, sub] = String(t.title).split(/:\s*/);
-  const words = (up ? main.toUpperCase() : main).split(' ');
-  const maxC = up ? 9 : 11; const lines = [];
-  for (const w of words) { const L = lines[lines.length - 1]; if (L && (L + ' ' + w).length <= maxC) lines[lines.length - 1] = L + ' ' + w; else lines.push(w); }
-  const k = up ? 0.74 : 0.56;
+  const lines = wrap(main, main.length > 14 ? 10 : 9);
+  const k = 0.56; // approx. glyph width / size for Bricolage 800
   const longest = Math.max(...lines.map((l) => l.length));
-  let fs = Math.min(up ? 40 : 44, 172 / (longest * k)); fs = Math.min(fs, (sub ? 58 : 66) / lines.length);
-  const lh = fs * 0.98, block = lines.length * lh;
-  const y0 = P + 16 + fs * 0.82 + Math.max(0, (64 - block - (sub ? 14 : 0)) / 2);
-  const tx = lines.map((l, i) => `<text x="14" y="${f1(y0 + i * lh)}" font-family="${up ? 'Inter,Arial,sans-serif' : 'Fraunces,Georgia,serif'}" font-weight="${up ? 800 : 700}" font-size="${f1(fs)}" letter-spacing="${up ? -0.5 : -0.8}" fill="${fg}"${l.length * fs * k > 172 ? ' textLength="172" lengthAdjust="spacingAndGlyphs"' : ''}>${esc(l)}</text>`).join('');
-  const sb = sub ? `<text x="14" y="${f1(y0 + (lines.length - 1) * lh + 15)}" font-family="Fraunces,Georgia,serif" font-style="italic" font-size="10.5" fill="${fg}" opacity=".9">${esc(sub)}</text>` : '';
-  const tag = `${String(t.language || '').toUpperCase()} · ${t.year || ''}${t.type === 'show' && t.platform ? ' · ' + t.platform.toUpperCase() : ''}`;
-  const id = 'pc' + ++uid;
-  const a11y = label ? `role="img" aria-label="Typographic poster for ${esc(t.title)}"` : 'aria-hidden="true" focusable="false"';
-  return `<svg viewBox="0 0 200 300" ${a11y}><rect width="200" height="300" fill="${bg}"/><clipPath id="${id}"><rect width="200" height="${P}"/></clipPath><g clip-path="url(#${id})"><g${(h >> 5) % 2 ? ' transform="translate(200 0) scale(-1 1)"' : ''}>${art}</g></g><path d="M14 ${P + 4}H186" stroke="${fg}" stroke-width="1" opacity=".6"/>${tx}${sb}<text x="14" y="289" font-family="Inter,Arial,sans-serif" font-weight="600" font-size="7.6" letter-spacing="1.4" fill="${fg}" opacity=".85">${esc(tag)}</text></svg>`;
+  let fs = Math.min(46, 172 / (longest * k));
+  fs = Math.min(fs, (sub ? 74 : 86) / lines.length);
+  const lh = fs * 0.92;
+  const name = director ? String(director) : '';
+  const subY = name ? 256 : 284;
+  const lastY = sub ? subY - 15 : (name ? 258 : 284);
+  const ys = lines.map((_, i) => lastY - (lines.length - 1 - i) * lh);
+  const tx = lines.map((l, i) => `<text x="14" y="${f1(ys[i])}" font-family="Bricolage Grotesque,Baloo 2,sans-serif" font-weight="800" font-size="${f1(fs)}" letter-spacing="-1" fill="${F}"${l.length * fs * k > 172 ? ' textLength="172" lengthAdjust="spacingAndGlyphs"' : ''}>${esc(l)}</text>`).join('');
+  const sb = sub ? `<text x="14" y="${f1(subY)}" font-family="Baloo 2,sans-serif" font-weight="700" font-size="11.5" fill="${F}" opacity=".92"${sub.length * 6 > 172 ? ' textLength="172" lengthAdjust="spacingAndGlyphs"' : ''}>${esc(sub)}</text>` : '';
+  // director credit: full name on its own line (never abbreviated)
+  const cr = name ? `<text x="14" y="272" font-family="Baloo 2,sans-serif" font-weight="800" font-size="7" letter-spacing="1.6" fill="${F}" opacity=".75">DIRECTED BY</text><text x="14" y="287" font-family="Baloo 2,sans-serif" font-weight="800" font-size="12" fill="${F}"${name.length * 6.3 > 172 ? ' textLength="172" lengthAdjust="spacingAndGlyphs"' : ''}>${esc(name)}</text>` : '';
+  const fadeTop = Math.max(120, ys[0] - fs - 20);
+
+  // top pills: language + year (never truncated: pill width follows the text), type glyph on the right
+  const tag = `${String(t.language || '').toUpperCase()} · ${t.year || ''}`;
+  const tw = tag.length * 6.4 + 18;
+  const pills = `<rect x="10" y="10" width="${f1(tw)}" height="21" rx="10.5" fill="#000" opacity=".42"/><text x="${f1(10 + tw / 2)}" y="24.4" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="10" letter-spacing=".8" fill="#fff">${esc(tag)}</text>` +
+    `<rect x="164" y="10" width="26" height="21" rx="8" fill="#000" opacity=".42"/><g transform="translate(171 14.5)">${t.type === 'show' ? ICON_TV : ICON_FILM}</g>`;
+
+  const a11y = label ? `role="img" aria-label="Generated poster for ${esc(t.title)}"` : 'aria-hidden="true" focusable="false"';
+  return `<svg viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice" ${a11y}><defs><linearGradient id="${id}g" x1="${g[0]}" y1="${g[1]}" x2="${g[2]}" y2="${g[3]}"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient><linearGradient id="${id}f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12041F" stop-opacity="0"/><stop offset="1" stop-color="#12041F" stop-opacity=".88"/></linearGradient></defs>` +
+    `<rect width="200" height="300" fill="url(#${id}g)"/><g${mirror}>${art}</g><rect y="${f1(fadeTop)}" width="200" height="${f1(300 - fadeTop)}" fill="url(#${id}f)"/>${pills}${tx}${sb}${cr}</svg>`;
 }

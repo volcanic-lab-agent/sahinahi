@@ -15,7 +15,7 @@ const PUBLIC = path.join(ROOT, 'public');
 const SECURE_COOKIE = process.env.INSECURE_COOKIE ? '' : '; Secure';
 
 // ---------- scoring rules ----------
-export const BADGE = { minCritic: 85, minAudience: 80, minCriticReviews: 30 };
+export const BADGE = { minCritic: 85, minAudience: 80, minCriticReviews: 5 };
 const pct = (s, n) => (n ? Math.round((s / n) * 100) : null);
 
 // ---------- storage ----------
@@ -25,6 +25,8 @@ function seedDb() {
 }
 fs.mkdirSync(DATA_DIR, { recursive: true });
 let db = fs.existsSync(DB_FILE) ? JSON.parse(fs.readFileSync(DB_FILE, 'utf8')) : seedDb();
+// Titles are static seed data: refresh them on every start (accounts, sessions and ratings are kept).
+db.titles = seedDb().titles;
 let saveTimer = null;
 function save() {
   clearTimeout(saveTimer);
@@ -48,7 +50,7 @@ function summary(t) {
   const certified = criticPct >= BADGE.minCritic && audiencePct >= BADGE.minAudience && c.sahi + c.nahi >= BADGE.minCriticReviews;
   return {
     id: t.id, title: t.title, type: t.type, platform: t.platform || null, language: t.language, year: t.year,
-    release: t.release, genres: t.genres, poster: t.poster, trending: t.trending,
+    release: t.release, genres: t.genres, director: t.director, poster: t.poster, trending: t.trending,
     critic: { pct: criticPct, count: c.sahi + c.nahi }, audience: { pct: audiencePct, count: a.total }, certified,
   };
 }

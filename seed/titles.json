@@ -21,9 +21,67 @@
     "runtime": "3h 2m",
     "synopsis": "Two revolutionaries in 1920s India forge an unlikely friendship while fighting the British Raj.",
     "critics": {
-      "sahi": 58,
-      "nahi": 9
+      "sahi": 6,
+      "nahi": 1
     },
+    "criticReviews": [
+      {
+        "outlet": "The Quint",
+        "critic": "Stutee Ghosh",
+        "url": "https://www.thequint.com/entertainment/movie-reviews/rrr-movie-review-jr-ntr-ram-charan-ss-rajamouli-alia-bhatt-ajay-devgn-film-review",
+        "rating": "3/5",
+        "verdict": "sahi",
+        "gist": "Finds the plot far-fetched but the visual flair and crowd-pleasing scale justify watching it on a big screen."
+      },
+      {
+        "outlet": "Bollywood Hungama",
+        "critic": "Taran Adarsh",
+        "url": "https://www.bollywoodhungama.com/movie/rrr/critic-review/",
+        "rating": "4/5",
+        "verdict": "sahi",
+        "gist": "Action-packed crowd-pleaser best enjoyed in theatres, with strong lead performances though pace sags after the interval."
+      },
+      {
+        "outlet": "Gulf News",
+        "critic": "Manjusha Radhakrishnan",
+        "url": "https://gulfnews.com/entertainment/bollywood/film-review-rrr-is-high-on-action-long-on-time-1.86716477",
+        "rating": "3/5",
+        "verdict": "sahi",
+        "gist": "Action and lead performances impress, yet the very long runtime and exaggerated emotion leave it feeling bloated."
+      },
+      {
+        "outlet": "The News Minute",
+        "critic": "Sowmya Rajendran",
+        "url": "https://www.thenewsminute.com/amp/story/andhra-pradesh/rrr-review-ss-rajamouli-film-visual-treat-takes-several-creative-liberties-162259",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Technically dazzling crowd-pleaser, but its fictionalised heroes lose the political substance and history of the real revolutionaries."
+      },
+      {
+        "outlet": "The Wire (Livewire)",
+        "critic": "Tanul Thakur",
+        "url": "https://livewire.thewire.in/livewire/rrr-blockbuster-movie-review-rajamouli/",
+        "rating": null,
+        "verdict": "nahi",
+        "gist": "Argues the bombast turns hollow, with a coincidence-driven plot and a troubling take on tribal characters and freedom struggle."
+      },
+      {
+        "outlet": "Screen Daily",
+        "critic": "Tara Judah",
+        "url": "https://screendaily.com/reviews/rrr-review/5169413.article",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Lavish crowd-pleasing epic whose spectacle outweighs its historical liberties."
+      },
+      {
+        "outlet": "Sight and Sound (BFI)",
+        "critic": "Sam Wigley",
+        "url": "https://www.bfi.org.uk/sight-and-sound/reviews/rrr-delirious-epic-tollywood-mythmaking",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Overblown and nationalistic with flat villains, yet admired for its confident, high-energy action and mythic showmanship."
+      }
+    ],
     "seedAudience": {
       "sahi": 687,
       "nahi": 131
@@ -57,14 +115,72 @@
     "runtime": "2h 49m",
     "synopsis": "A man driven by a personal vendetta sets out to rectify wrongs in society, taking on a ruthless arms dealer.",
     "critics": {
-      "sahi": 22,
-      "nahi": 35
+      "sahi": 6,
+      "nahi": 1
     },
+    "criticReviews": [
+      {
+        "outlet": "The Quint",
+        "critic": "Pratikshya Mishra",
+        "url": "https://www.thequint.com/amp/story/entertainment/movie-reviews/jawan-full-movie-review-shah-rukh-khan-action-movie-nayanthara-vijay-sethupathi-atlee-director",
+        "rating": null,
+        "verdict": "nahi",
+        "gist": "Strong action and performances, but preachy exposition, predictable second half and thin dialogue hold it back from greatness."
+      },
+      {
+        "outlet": "The News Minute",
+        "critic": "Sowmya Rajendran",
+        "url": "https://www.thenewsminute.com/amp/story/flix/jawan-review-shah-rukh-khans-brings-anti-establishment-cinema-to-bollywood",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Derivative, messy and unsubtle masala, rescued by Khan's charm and Vijay Sethupathi's villain turn."
+      },
+      {
+        "outlet": "The Hans India",
+        "critic": null,
+        "url": "https://www.thehansindia.com/movie-reviews/jawan-review-an-explosion-79704",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Typical big-budget Atlee action, predictable in the second half, lifted by Khan and Sethupathi."
+      },
+      {
+        "outlet": "Scroll",
+        "critic": "Nandini Ramnath",
+        "url": "https://scroll.in/reel/1055375/jawan-review-a-rousing-guts-and-glycerine-saga",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Energetic action film where Khan's charisma carries a contrived plot and uneven supporting acting."
+      },
+      {
+        "outlet": "Bollywood Hungama",
+        "critic": null,
+        "url": "https://www.bollywoodhungama.com/movie/jawan/critic-review/jawan-movie-review",
+        "rating": "4.5/5",
+        "verdict": "sahi",
+        "gist": "High-energy spectacle with a standout Khan, though momentum dips in the second half."
+      },
+      {
+        "outlet": "Onmanorama",
+        "critic": "Swathi P Ajith",
+        "url": "https://www.onmanorama.com/entertainment/movie-reviews/2023/09/07/jawan-movie-review-shah-rukh-khan-nayanthara-vijay-sethupathi-atlee.html",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Action-heavy crowd-pleaser carried by Khan, though its emotional punch and some story choices fall short."
+      },
+      {
+        "outlet": "The Indian Express",
+        "critic": "Shubhra Gupta",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/jawan-movie-review-shah-rukh-khan-nayanthara-vijay-sethupathi-8928715/",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Describes a loud, crowd-pleasing masala hit driven by Atlee's excess and Khan's star presence."
+      }
+    ],
     "seedAudience": {
       "sahi": 1249,
       "nahi": 734
     },
-    "trending": 90,
+    "trending": 87,
     "poster": {
       "bg": "#1d3557",
       "fg": "#e76f51",
@@ -93,14 +209,64 @@
     "runtime": "2h 26m",
     "synopsis": "Based on the true story of Manoj Kumar Sharma, who rose from poverty in Chambal to clear the UPSC exam.",
     "critics": {
-      "sahi": 49,
-      "nahi": 10
+      "sahi": 5,
+      "nahi": 1
     },
+    "criticReviews": [
+      {
+        "outlet": "Bollywood Hungama",
+        "critic": null,
+        "url": "https://www.bollywoodhungama.com/movie/12th-fail/critic-review/12th-fail-movie-review",
+        "rating": "2.5/5",
+        "verdict": "nahi",
+        "gist": "Sincere, inspiring story but uneven, with weak music and a familiar finale; doubts about box office."
+      },
+      {
+        "outlet": "Outlook India",
+        "critic": "Prateek Sur",
+        "url": "https://www.outlookindia.com/art-entertainment/-12th-fail-movie-review-vikrant-massey-gives-a-career-best-performance-despite-vidhu-vinod-chopra-s-hard-hitting-story-going-predictable-movie_reviews-329632",
+        "rating": "3/5",
+        "verdict": "sahi",
+        "gist": "Familiar and predictable story, yet emotional impact and Massey's lead performance justify one watch."
+      },
+      {
+        "outlet": "The Week",
+        "critic": "Pooja Biraia",
+        "url": "https://www.theweek.in/review/movies/2023/10/27/12th-fail-review-a-heartwarming-tale-of-trials-hope-and-triumph.html",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Gripping, uplifting true story of a determined aspirant, anchored by a strong Vikrant Massey."
+      },
+      {
+        "outlet": "Free Press Journal",
+        "critic": "Rohit Bhatnagar",
+        "url": "https://www.freepressjournal.in/amp/entertainment/12th-fail-review-vikrant-masseys-film-passes-with-distinction-but-love-story-pulls-it-down",
+        "rating": "3/5",
+        "verdict": "sahi",
+        "gist": "Strong lead and solid first half are undercut when the romance subplot takes over."
+      },
+      {
+        "outlet": "Scroll",
+        "critic": "Nandini Ramnath",
+        "url": "https://scroll.in/reel/1058080/12th-fail-review-an-emotionally-resonant-saga-of-determination-and-hope",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Heartfelt look at ambition and perseverance, though length and piled-on hardships weaken it; Massey stands out."
+      },
+      {
+        "outlet": "Deccan Chronicle",
+        "critic": "L. Ravichander",
+        "url": "https://www.deccanchronicle.com/entertainment/movie-reviews/011123/12th-fail-movie-review.html",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Sincere, atypical Chopra film carried by Massey, though marketing was poor and some supporting roles are weak."
+      }
+    ],
     "seedAudience": {
       "sahi": 2163,
       "nahi": 507
     },
-    "trending": 95,
+    "trending": 92,
     "poster": {
       "bg": "#2a4d3a",
       "fg": "#d9c27a",
@@ -129,14 +295,72 @@
     "runtime": "2h 2m",
     "synopsis": "Two young brides are accidentally swapped on a train in rural India, setting off a gentle, funny search.",
     "critics": {
-      "sahi": 28,
-      "nahi": 7
+      "sahi": 7,
+      "nahi": 0
     },
+    "criticReviews": [
+      {
+        "outlet": "The Quint",
+        "critic": "Pratikshya Mishra",
+        "url": "https://www.thequint.com/entertainment/movie-reviews/laapataa-ladies-kiran-rao-film-movie-review-feminist-take-patriarchy-small-town-rural-india-aamir-khan",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Thoughtful, emotionally engaging film centred on women backing each other, with some heavy-handed dialogue."
+      },
+      {
+        "outlet": "Outlook India",
+        "critic": "IANS",
+        "url": "https://www.outlookindia.com/art-entertainment/laapataa-ladies-movie-review-kiran-rao-triumphs-with-delightful-nuanced-comedy",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Warm, funny comedy set amid small-town patriarchy, giving its two new leads room to grow."
+      },
+      {
+        "outlet": "Film Companion",
+        "critic": "Rahul Desai",
+        "url": "https://www.filmcompanion.in/reviews/bollywood-review/laapataa-ladies-review-solid-feel-good-storytelling",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Familiar plot, but a good cast and gentle, hopeful view of gender roles make it easy to enjoy."
+      },
+      {
+        "outlet": "Bollywood Hungama",
+        "critic": null,
+        "url": "https://www.bollywoodhungama.com/movie/laapataa-ladies/critic-review/laapataa-ladies-movie-review/laapataa-ladies-works-due-to-the-plot-performances-and-some-scenes",
+        "rating": "3/5",
+        "verdict": "sahi",
+        "gist": "Works thanks to its story, performances and funny-emotional moments, despite loose ends and low buzz."
+      },
+      {
+        "outlet": "Scroll",
+        "critic": "Nandini Ramnath",
+        "url": "https://scroll.in/reel/1064332/laapataa-ladies-review-a-beguiling-comedy-about-accidental-empowerment",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Charming light comedy on a bride mix-up and identity, though some plot turns feel forced."
+      },
+      {
+        "outlet": "Gulf News",
+        "critic": "Manjusha Radhakrishnan",
+        "url": "https://gulfnews.com/entertainment/bollywood/film-review-kiran-raos-laapataa-ladies-is-a-charming-satire-set-in-rural-india-1.101355132",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Warm, well-acted, gently satirical comedy that offers an uplifting alternative to grimmer films."
+      },
+      {
+        "outlet": "South First",
+        "critic": "Prabhatha Rigobertha",
+        "url": "https://thesouthfirst.com/entertainment/laapataa-ladies-hindi-movie-review",
+        "rating": "4/5",
+        "verdict": "sahi",
+        "gist": "Gently feminist comedy-drama handling serious themes lightly, hurt only by a weak corrupt-politician subplot."
+      }
+    ],
     "seedAudience": {
       "sahi": 956,
       "nahi": 450
     },
-    "trending": 98,
+    "trending": 95,
     "poster": {
       "bg": "#3d1f5c",
       "fg": "#f2b84b",
@@ -165,14 +389,64 @@
     "runtime": "2h 23m",
     "synopsis": "The town of Chanderi faces a new terror, the headless Sarkata, and turns to Stree for help.",
     "critics": {
-      "sahi": 40,
-      "nahi": 21
+      "sahi": 5,
+      "nahi": 1
     },
+    "criticReviews": [
+      {
+        "outlet": "The Quint",
+        "critic": "Pratikshya Mishra",
+        "url": "https://www.thequint.com/entertainment/movie-reviews/stree-2-full-movie-review-rajkummar-rao-shraddha-kapoor-abhishek-banerjee-horror-dinesh-vijan-universe",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Funny first half and timely themes, but weak effects and a sagging second half dull the scares."
+      },
+      {
+        "outlet": "Pinkvilla",
+        "critic": "Rishil Jogani",
+        "url": "https://www.pinkvilla.com/entertainment/reviews/stree-2-review-shraddha-kapoor-and-rajkummar-rao-fronted-ensemble-is-a-technical-accomplishment-but-suffers-from-the-forced-universe-syndrome-1339234",
+        "rating": "2.5/5",
+        "verdict": "nahi",
+        "gist": "Grand in scale, but patchy humour and a forced shared-universe push hold the sequel back."
+      },
+      {
+        "outlet": "Bollywood Hungama",
+        "critic": null,
+        "url": "https://www.bollywoodhungama.com/movie/stree-2-2/critic-review/stree-2-2-movie-review/stree-2-marks-the-birth-of-a-successful-franchise-and-is-laced-with-humour-and-horror",
+        "rating": "4.5/5",
+        "verdict": "sahi",
+        "gist": "Reviewer sees a franchise launching successfully, with plenty of laughs and chills, and expects big box office."
+      },
+      {
+        "outlet": "Free Press Journal",
+        "critic": "Prathamesh Jadhav",
+        "url": "https://www.freepressjournal.in/movie-review/stree-2-review-shraddha-kapoor-rajkummar-raos-horror-comedy-sequel-is-enjoyable-but-lacks-sharpness",
+        "rating": "3/5",
+        "verdict": "sahi",
+        "gist": "Entertaining with good supporting turns, yet loosely plotted, overstuffed with world-building and in need of tighter editing."
+      },
+      {
+        "outlet": "The Tribune",
+        "critic": "Nonika Singh",
+        "url": "https://www.tribuneindia.com/news/movie-review/fear-tears-and-laughs-twice-over",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Matches the original's fun, with sharp writing, solid acting and some heart, and promises a horror universe."
+      },
+      {
+        "outlet": "FilmiBeat",
+        "critic": "Murtuza Iqbal",
+        "url": "https://filmibeat.com/bollywood/reviews/2024/stree-2-review-ratings-shraddha-kapoor-rajkummar-rao-pankaj-tripathi-a-super-entertaining-film-412301.html",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Delivers the horror-comedy fans expected, with sharp jokes, strong performances and surprises worth waiting for."
+      }
+    ],
     "seedAudience": {
       "sahi": 946,
       "nahi": 236
     },
-    "trending": 99,
+    "trending": 96,
     "poster": {
       "bg": "#0f4c5c",
       "fg": "#f6ae2d",
@@ -202,9 +476,75 @@
     "runtime": "2h 45m",
     "synopsis": "A retired jailer hunts an idol-smuggling gang after his police officer son goes missing.",
     "critics": {
-      "sahi": 28,
-      "nahi": 6
+      "sahi": 5,
+      "nahi": 3
     },
+    "criticReviews": [
+      {
+        "outlet": "The Quint",
+        "critic": "Pratikshya Mishra",
+        "url": "https://www.thequint.com/entertainment/movie-reviews/jailer-rajinikanth-latest-movie-full-film-review-nelson-director-mohanlal-cameo-video-jackie-shroff-yogi-babu-comedy",
+        "rating": null,
+        "verdict": "nahi",
+        "gist": "Leans heavily on the star, leaving a thin plot and wasted side roles, though the villain impresses."
+      },
+      {
+        "outlet": "Film Companion",
+        "critic": null,
+        "url": "https://www.filmcompanion.in/reviews/tamil-review/jailer-review-the-rajini-we-love-is-here-but-in-a-nelson-movie-without-an-edge-mohanlal-shiva-rajkumar-rajinikanth-yogi-babu-tamil-movie",
+        "rating": null,
+        "verdict": "nahi",
+        "gist": "Rajinikanth is in lovable form, but the film lacks the director's signature sharpness."
+      },
+      {
+        "outlet": "The News Minute",
+        "critic": "Bharathy Singaravel",
+        "url": "https://www.thenewsminute.com/article/jailer-review-rajinikanth-heart-nelson-s-quirky-fun-film-180888",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Silly yet entertaining crowd-pleaser from a winning star-director pairing, marred by sexist and offensive jokes."
+      },
+      {
+        "outlet": "Onmanorama",
+        "critic": "Swathi P Ajith",
+        "url": "https://www.onmanorama.com/entertainment/movie-reviews/2023/08/10/jailer-rajinikanth-movie-review-tamil-nelson-dilipkumar-mohanlal.html",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Worth a theatre trip for mass-entertainment fans; slower second half, but cameos and climax keep it lively."
+      },
+      {
+        "outlet": "Free Press Journal",
+        "critic": "Vijayalakshmi Narayanan",
+        "url": "https://www.freepressjournal.in/entertainment/jailer-movie-review-an-unapologetic-celebration-of-rajinikanths-heroism-thats-mostly-enjoyable",
+        "rating": "3/5",
+        "verdict": "sahi",
+        "gist": "Light entertainer riding on the star's fan appeal, with little for others in the cast but decent comedy and music."
+      },
+      {
+        "outlet": "Gulf News",
+        "critic": "Rajagopalan Venkataraman",
+        "url": "https://gulfnews.com/entertainment/south-indian/review-of-jailer-starring-rajinikanth-a-tale-of-two-contrasting-halves-1.1692610779822",
+        "rating": "3/5",
+        "verdict": "sahi",
+        "gist": "Engaging first half with a restrained lead, then a second half leaning on cameos and familiar beats."
+      },
+      {
+        "outlet": "The South First",
+        "critic": "Manigandan KR",
+        "url": "https://thesouthfirst.com/entertainment/jailer-movie-review",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Broadly appealing action thriller with a strong villain, though intensity dips after the interval."
+      },
+      {
+        "outlet": "Telangana Today",
+        "critic": "Saki",
+        "url": "https://telanganatoday.com/jailer-review-this-is-rajinis-beast-action-comedy",
+        "rating": null,
+        "verdict": "nahi",
+        "gist": "Mixed bag: good action and an energetic lead, undercut by a second half with weak comedy."
+      }
+    ],
     "seedAudience": {
       "sahi": 1217,
       "nahi": 198
@@ -237,14 +577,72 @@
     "runtime": "2h 20m",
     "synopsis": "A barber files a strange police complaint about a stolen dustbin, and the truth behind it slowly unfolds.",
     "critics": {
-      "sahi": 48,
-      "nahi": 8
+      "sahi": 7,
+      "nahi": 0
     },
+    "criticReviews": [
+      {
+        "outlet": "Onmanorama",
+        "critic": "Swathi P Ajith",
+        "url": "https://www.onmanorama.com/entertainment/movie-reviews/2024/06/14/maharaja-movie-review-tamil-vijay-sethupathi-anurag-kashyap-revenge-drama.html",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Engaging revenge thriller carried by its lead, though pace is slow, climax predictable and violence heavy."
+      },
+      {
+        "outlet": "Gulf News",
+        "critic": "Manjusha Radhakrishnan",
+        "url": "https://gulfnews.com/entertainment/south-indian/movie-review-vijay-sethupathis-whodunit-thriller-maharaja-packs-a-punch-1.1718970758153",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Uneven opening but a gripping, disturbing second half, with the lead delivering a standout performance."
+      },
+      {
+        "outlet": "The South First",
+        "critic": "Avinash Ramachandran",
+        "url": "https://thesouthfirst.com/entertainment/maharaja-tamil-movie-review/",
+        "rating": "3/5",
+        "verdict": "sahi",
+        "gist": "Twisty and gripping despite convenient coincidences, with the star holding it together."
+      },
+      {
+        "outlet": "The News Minute",
+        "critic": "Sowmya Rajendran",
+        "url": "https://www.thenewsminute.com/tamil-nadu/maharaja-review-vijay-sethupathis-50th-is-an-intriguing-thriller-though-flawed",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Dark, fast thriller with striking twists, though some strain belief and sexual violence is handled poorly."
+      },
+      {
+        "outlet": "Film Companion",
+        "critic": "Sruthi Ganapathy Raman",
+        "url": "https://www.filmcompanion.in/reviews/tamil-review/maharaja-review-a-gripping-flawed-human-drama-in-which-writing-is-the-hero-vijay-sethupathi-anurag-kashyap",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Intricately woven screenplay keeps it gripping despite tangled timelines and thin women characters."
+      },
+      {
+        "outlet": "Pinkvilla",
+        "critic": "Goutham S.",
+        "url": "https://www.pinkvilla.com/entertainment/reviews/maharaja-movie-review-vijay-sethupathi-stands-out-in-the-action-packed-revenge-flick-with-a-well-written-screenplay-by-nithilan-swaminathan-1316731",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Well-staged action and a driving score make it a good big-screen revenge thriller, despite a familiar premise."
+      },
+      {
+        "outlet": "Gulte",
+        "critic": "Satya",
+        "url": "https://gulte.com/moviereviews/298361/maharaja-movie-review",
+        "rating": "3/5",
+        "verdict": "sahi",
+        "gist": "Twists and storytelling shine with a strong lead, while the second half occasionally drags."
+      }
+    ],
     "seedAudience": {
       "sahi": 1199,
       "nahi": 228
     },
-    "trending": 97,
+    "trending": 94,
     "poster": {
       "bg": "#24324a",
       "fg": "#c8553d",
@@ -272,14 +670,72 @@
     "runtime": "2h 15m",
     "synopsis": "A group of friends on a trip to Kodaikanal must rescue one of their own who falls into the Guna Caves.",
     "critics": {
-      "sahi": 45,
-      "nahi": 2
+      "sahi": 7,
+      "nahi": 0
     },
+    "criticReviews": [
+      {
+        "outlet": "Onmanorama",
+        "critic": "Princy Alexander",
+        "url": "https://www.onmanorama.com/entertainment/movie-reviews/2024/02/22/manjummel-boys-soubin-shahir-sreenath-bhasi-chidambaram-movie-review.html",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Values the friends' bond over pure suspense; the middle sags a little but the climax pays off."
+      },
+      {
+        "outlet": "The News Minute",
+        "critic": "Cris",
+        "url": "https://www.thenewsminute.com/kerala/manjummel-boys-review-soubin-and-bhasi-keep-you-hooked-to-this-gripping-rescue-thriller",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Gripping rescue story with strong lead performances, though the cave melodrama could have been dialed down."
+      },
+      {
+        "outlet": "Pinkvilla",
+        "critic": "S Devasankar",
+        "url": "https://www.pinkvilla.com/entertainment/reviews/manjummel-boys-movie-review-sreenath-soubin-shahirs-survival-thriller-is-heart-thumping-tale-that-exemplifies-friendship-1280688",
+        "rating": "4/5",
+        "verdict": "sahi",
+        "gist": "Tense, well-crafted true-story survival film worth a big-screen viewing, with only a familiar second half."
+      },
+      {
+        "outlet": "The South First",
+        "critic": "Arjun Ramachandran",
+        "url": "https://thesouthfirst.com/entertainment/manjummel-boys-movie-review",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Turns a real 2006 cave ordeal into an emotional drama, with a long, nail-biting rescue sequence."
+      },
+      {
+        "outlet": "Film Companion",
+        "critic": "Vishal Menon",
+        "url": "https://www.filmcompanion.in/reviews/malayalam-review/manjummel-boys-uses-a-nerve-wracking-survival-thriller-to-give-us-one-of-the-great-friendship-stories-chidambaram-soubin-shahir-sreenath-bhasi",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Standout survival thriller that doubles as a moving friendship story, credited to its writer-director's craft."
+      },
+      {
+        "outlet": "Cinejosh",
+        "critic": "RamBabu Parvathaneni",
+        "url": "https://www.cinejosh.com/review/manjummel-boys/1623",
+        "rating": "3/5",
+        "verdict": "sahi",
+        "gist": "Gripping and naturally acted, but a slow start and thin story hold it back somewhat."
+      },
+      {
+        "outlet": "High on Films",
+        "critic": "Anju Devadas",
+        "url": "https://www.highonfilms.com/manjummel-boys-2024-movie-review/",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Celebrates friendship and holds tension despite a known outcome, though some characters feel one-dimensional."
+      }
+    ],
     "seedAudience": {
       "sahi": 2491,
       "nahi": 187
     },
-    "trending": 96,
+    "trending": 93,
     "poster": {
       "bg": "#40531b",
       "fg": "#f0c75e",
@@ -307,14 +763,72 @@
     "runtime": "2h 36m",
     "synopsis": "A heartbroken graduate moves to Hyderabad and falls for a confident young professional.",
     "critics": {
-      "sahi": 38,
-      "nahi": 24
+      "sahi": 6,
+      "nahi": 1
     },
+    "criticReviews": [
+      {
+        "outlet": "Onmanorama",
+        "critic": "Princy Alexander",
+        "url": "https://www.onmanorama.com/entertainment/movie-reviews/2024/02/09/girish-ad-premalu-fun-watch-naslen-movie-review-super-sharanya-actors.html",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Predictable story rescued by humour, romance and Naslen's lead turn; a charming, fun watch."
+      },
+      {
+        "outlet": "The South First",
+        "critic": "Arjun Ramachandran",
+        "url": "https://thesouthfirst.com/entertainment/premalu-malayalam-movie-review/",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Lively romcom that stays entertaining throughout on the strength of easy chemistry and sharp comic timing."
+      },
+      {
+        "outlet": "Outlook India",
+        "critic": "Snigdha Nalini",
+        "url": "https://www.outlookindia.com/art-entertainment/premalu-on-disney-hotstar-movie-review-naslen-and-mamitha-baiju-elevate-this-cliche-romcom-with-their-heartfelt-performances",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Clichéd and predictable, yet the leads' charm and humour make it a pleasant unwinding watch."
+      },
+      {
+        "outlet": "The News Minute",
+        "critic": "Cris",
+        "url": "https://www.thenewsminute.com/kerala/premalu-review-mamitha-naslens-striking-performances-hold-this-cheesy-rom-com-together",
+        "rating": "2.5/5",
+        "verdict": "nahi",
+        "gist": "Young cast carries it, but overcooked jokes and a forced ending leave it below the director's earlier work."
+      },
+      {
+        "outlet": "Film Companion",
+        "critic": "Vishal Menon",
+        "url": "https://www.filmcompanion.in/reviews/malayalam-review/premalu-review-a-joyous-comedy-populated-with-a-bunch-of-the-most-loveable-losers-girish-ad",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Generic plot made warm and funny by sharp writing and lovable characters, despite a long runtime."
+      },
+      {
+        "outlet": "Pinkvilla",
+        "critic": "Nikhil Sebastian",
+        "url": "https://www.pinkvilla.com/entertainment/reviews/premalu-movie-review-girish-ads-latest-gen-z-romantic-comedy-is-hilariously-relatable-and-aims-as-a-potential-blockbuster-1277599",
+        "rating": "4/5",
+        "verdict": "sahi",
+        "gist": "Funny, entertaining and worth a theatre ticket; seen as the director's best work in years."
+      },
+      {
+        "outlet": "Deccan Herald",
+        "critic": null,
+        "url": "https://www.deccanherald.com/entertainment/premalu-movie-review-a-cheesy-entertaining-rom-com-2986610",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Cheesy and loophole-ridden but easy, enjoyable weekend fare thanks to humour and performances."
+      }
+    ],
     "seedAudience": {
       "sahi": 886,
       "nahi": 182
     },
-    "trending": 94,
+    "trending": 91,
     "poster": {
       "bg": "#7a1f2b",
       "fg": "#e8a33d",
@@ -343,14 +857,72 @@
     "runtime": "2h 39m",
     "synopsis": "Three college students in Bengaluru befriend a flamboyant local gangster to settle a score with seniors.",
     "critics": {
-      "sahi": 41,
-      "nahi": 12
+      "sahi": 7,
+      "nahi": 0
     },
+    "criticReviews": [
+      {
+        "outlet": "The News Minute",
+        "critic": "Sowmya Rajendran",
+        "url": "https://www.thenewsminute.com/flix/aavesham-review-fahadh-faasil-is-a-vibe-in-this-self-aware-gangster-spoof",
+        "rating": "3/5",
+        "verdict": "sahi",
+        "gist": "Fahadh's over-the-top gangster act props up a thin, self-aware spoof that is uneven but fun."
+      },
+      {
+        "outlet": "Onmanorama",
+        "critic": "Swathi P Ajith",
+        "url": "https://www.onmanorama.com/entertainment/movie-reviews/2024/04/11/aavesham-movie-review-fahadh-faasil-jithu-madhavan-malayalam.html",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Ranga is a memorable character and the film is consistently funny, though the second half loses pace."
+      },
+      {
+        "outlet": "Pinkvilla",
+        "critic": "Goutham S",
+        "url": "https://www.pinkvilla.com/entertainment/reviews/aavesham-movie-review-fahadh-faasil-unleashes-a-storm-with-unhinged-performance-in-this-comedy-flick-1294543",
+        "rating": "4/5",
+        "verdict": "sahi",
+        "gist": "Chaotic, hilarious comedy driven by Fahadh's wild performance, best enjoyed in a theatre despite some dragging scenes."
+      },
+      {
+        "outlet": "Film Companion",
+        "critic": "Vishal Menon",
+        "url": "https://www.filmcompanion.in/reviews/malayalam-review/aavesham-review-a-kickass-fafa-kidnaps-this-wobbly-gangster-comedy-fahadh-faasil-jithu-madhavan",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Stylish gangster comedy with a strong first half and good music, but energy dips in the middle."
+      },
+      {
+        "outlet": "The Week",
+        "critic": "Nirmal Jovial",
+        "url": "https://www.theweek.in/review/movies/2024/04/11/aavesham-review-this-fahadh-faasil-movie-wont-disappoint.amp.html",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Entertaining mobster comedy for a relaxed watch, though the plot is thin and clichéd."
+      },
+      {
+        "outlet": "The South First",
+        "critic": "Arjun Ramachandran",
+        "url": "https://thesouthfirst.com/entertainment/aavesham-malayalam-movie-review",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Crowd-pleasing action comedy showcasing Fahadh's flamboyant turn; strong comedy and music offset an unoriginal story."
+      },
+      {
+        "outlet": "Deccan Herald",
+        "critic": null,
+        "url": "https://deccanherald.com/entertainment/aavesham-movie-review-fahadh-faasil-shines-in-an-entertainer-that-satirises-blockbuster-cinema-2976412",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Fahadh's unpredictability anchors an entertainer that spoofs blockbuster cinema."
+      }
+    ],
     "seedAudience": {
       "sahi": 2787,
       "nahi": 147
     },
-    "trending": 93,
+    "trending": 90,
     "poster": {
       "bg": "#1d3557",
       "fg": "#e76f51",
@@ -378,14 +950,80 @@
     "runtime": "3h 20m",
     "synopsis": "Red sandalwood smuggler Pushpa Raj tightens his grip on the syndicate while an old enemy closes in.",
     "critics": {
-      "sahi": 27,
-      "nahi": 29
+      "sahi": 3,
+      "nahi": 5
     },
+    "criticReviews": [
+      {
+        "outlet": "Outlook India",
+        "critic": "Anjali Rawat",
+        "url": "https://www.outlookindia.com/entertainment-spotlight/review/pushpa-2-the-rule-review-power-ambition-unmatched-action",
+        "rating": "3.4/5",
+        "verdict": "sahi",
+        "gist": "High-energy sequel that meets expectations on the strength of its lead, with minor pacing and predictability issues."
+      },
+      {
+        "outlet": "The Quint",
+        "critic": "Pratikshya Mishra",
+        "url": "https://www.thequint.com/entertainment/movie-reviews/pushpa-2-pusha-the-rule-allu-arjun-full-movie-review-release-rashmika-mandanna-fahadh-faasil",
+        "rating": null,
+        "verdict": "nahi",
+        "gist": "Committed lead and striking visuals, but too many subplots and a weak script leave it feeling unfinished."
+      },
+      {
+        "outlet": "Bollywood Hungama",
+        "critic": null,
+        "url": "https://www.bollywoodhungama.com/movie/pushpa-2-rule/critic-review/pushpa-2-rule-movie-review/pushpa-2-the-rule-is-a-wildfire-entertainer",
+        "rating": "4.5/5",
+        "verdict": "sahi",
+        "gist": "Crowd-pleasing spectacle with strong action and emotion, a touch long, expected to be a huge hit."
+      },
+      {
+        "outlet": "Onmanorama",
+        "critic": "Swathi P Ajith",
+        "url": "https://www.onmanorama.com/entertainment/movie-reviews/2024/12/05/pushpa-2-movie-review-allu-arjun-rashmika-mandanna-sukumar.html",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Immersive, energetic ride best suited to the star's fans on the big screen, with threads left for a sequel."
+      },
+      {
+        "outlet": "DT Next",
+        "critic": "Niranjan A",
+        "url": "https://www.dtnext.in/entertainment/cinema/pushpa-2-the-rule-review-allu-arjun-fafa-anchors-this-middling-sequel-813918",
+        "rating": "2.5/5",
+        "verdict": "nahi",
+        "gist": "Two leads carry it, but length and crowded subplots pad it out and the big showdown underwhelms."
+      },
+      {
+        "outlet": "Scroll.in",
+        "critic": "Nandini Ramnath",
+        "url": "https://scroll.in/reel/1076140/pushpa-2-the-rule-review-allu-arjun-is-on-fire-in-a-punishingly-long-sequel",
+        "rating": null,
+        "verdict": "nahi",
+        "gist": "Bloated and repeatedly echoing the first film, redeemed mainly by the lead's magnetic performance."
+      },
+      {
+        "outlet": "Hollywood Reporter India",
+        "critic": "Rahul Desai",
+        "url": "https://www.hollywoodreporterindia.com/reviews/theatrical/pushpa-2-the-rule-movie-review-come-for-allu-arjun-stay-for-allu-arjun",
+        "rating": null,
+        "verdict": "nahi",
+        "gist": "Star charisma holds a repetitive, loose story together, while its gender politics are muddled."
+      },
+      {
+        "outlet": "Deccan Herald",
+        "critic": null,
+        "url": "https://www.deccanherald.com/entertainment/pushpa-2-the-rule-movie-review-this-pushpa-is-loud-but-doesnt-hesitate-to-cry-3305541",
+        "rating": "2/5",
+        "verdict": "nahi",
+        "gist": "Loud sequel with a lead who is also willing to show emotion; rated low overall."
+      }
+    ],
     "seedAudience": {
       "sahi": 625,
       "nahi": 77
     },
-    "trending": 100,
+    "trending": 97,
     "poster": {
       "bg": "#2a4d3a",
       "fg": "#d9c27a",
@@ -414,9 +1052,75 @@
     "runtime": "2h 28m",
     "synopsis": "A village's sacred bond with its forest deity is tested when a forest officer and a landlord's greed collide.",
     "critics": {
-      "sahi": 38,
-      "nahi": 9
+      "sahi": 7,
+      "nahi": 1
     },
+    "criticReviews": [
+      {
+        "outlet": "The South First",
+        "critic": "Shashiprasad S M",
+        "url": "https://www.thesouthfirst.com/entertainment/kantara-review-a-fairy-tale-that-is-nothing-short-of-brilliant/",
+        "rating": "4/5",
+        "verdict": "sahi",
+        "gist": "Ranks it among the best Kannada films, crediting Rishab Shetty's performance as the highlight."
+      },
+      {
+        "outlet": "The Wire (Livewire)",
+        "critic": "Tanul Thakur",
+        "url": "https://livewire.thewire.in/livewire/review-kantara-is-doused-in-local-flavour-and-tension-but-is-lopsided/",
+        "rating": null,
+        "verdict": "nahi",
+        "gist": "Striking visuals and a powerful climax, but uneven writing, thin supporting roles and some sexist moments drag it down."
+      },
+      {
+        "outlet": "The News Minute",
+        "critic": "Shuklaji",
+        "url": "https://www.thenewsminute.com/article/kantara-review-rishab-shetty-s-film-vivid-powerful-and-just-pure-fun-168430",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "A fun, original mix of folklore and mass entertainment with strong craft, though the writing stays thin in places."
+      },
+      {
+        "outlet": "Free Press Journal",
+        "critic": "Sanjana Deshpande",
+        "url": "https://www.freepressjournal.in/movie-review/kantara-review-rishab-shettys-film-is-an-immersive-spectacle-on-karnatakas-folklore-and-performative-culture",
+        "rating": "4.5/5",
+        "verdict": "sahi",
+        "gist": "Visually immersive and worth watching, with the land-rights subplot being the one underdeveloped thread."
+      },
+      {
+        "outlet": "Swarajya",
+        "critic": "Harsha Bhat",
+        "url": "https://swarajyamag.com/amp/story/movies%2Fkantara-cinematic-excellence-both-in-spirit-and-in-form",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Praises its rooted storytelling, respectful handling of coastal spirit-worship traditions, performances, editing and visuals."
+      },
+      {
+        "outlet": "123telugu",
+        "critic": null,
+        "url": "https://123telugu.com/?p=677127",
+        "rating": "3.25/5",
+        "verdict": "sahi",
+        "gist": "A raw rustic drama lifted by the lead performance and climax, but predictable and overlong."
+      },
+      {
+        "outlet": "DailyO",
+        "critic": "Shaurya Thapa",
+        "url": "https://dailyo.in/entertainment/kantara-on-amazon-prime-review-kannada-folk-horrors-shiva-over-brahmastras-shiva-38049",
+        "rating": "4/5",
+        "verdict": "sahi",
+        "gist": "Calls it a must-watch folk horror with a strong lead turn, while the heroine's role is underwritten."
+      },
+      {
+        "outlet": "Deccan Herald",
+        "critic": "Vivek M. V.",
+        "url": "https://www.deccanherald.com/entertainment/kantara-review-rishab-shines-in-a-technical-marvel-1149567.html",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Appreciates it as a technically accomplished film where Rishab Shetty's performance stands out."
+      }
+    ],
     "seedAudience": {
       "sahi": 426,
       "nahi": 22
@@ -449,9 +1153,67 @@
     "runtime": "2h 44m",
     "synopsis": "A lonely factory worker's life changes when a stray Labrador named Charlie walks into it.",
     "critics": {
-      "sahi": 59,
-      "nahi": 10
+      "sahi": 7,
+      "nahi": 0
     },
+    "criticReviews": [
+      {
+        "outlet": "Scroll.in",
+        "critic": "Nandini Ramnath",
+        "url": "https://scroll.in/reel/1025457/777-charlie-review-15-10-for-the-four-legged-heroine",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "The dog steals the show, though the story turns overly sentimental and wanders, leaving the human lead overshadowed."
+      },
+      {
+        "outlet": "The Quint",
+        "critic": "Soundarya Athimuthu",
+        "url": "https://www.thequint.com/entertainment/movie-reviews/777-charlie-movie-review-rakshit-shetty-kiran-raj-directorial-funny-yet-emotional-man-dog-tale",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "A warm man-and-dog story that works despite predictable beats and could win over even non-pet owners."
+      },
+      {
+        "outlet": "The News Minute",
+        "critic": "Shuklaji",
+        "url": "https://www.thenewsminute.com/article/777-charlie-review-epic-man-dog-tale-ebbs-and-flows-tug-your-heartstrings-164835",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Heartwarming bond between a grumpy loner and his dog, held back slightly by predictability and a heavy-handed score."
+      },
+      {
+        "outlet": "Filmibeat",
+        "critic": "Johnson Thomas",
+        "url": "https://www.filmibeat.com/kannada/reviews/2022/777-charlie-movie-review-rakshit-shetty-s-man-dog-bonding-adventure-touches-your-heart-335953.html",
+        "rating": "3/5",
+        "verdict": "sahi",
+        "gist": "Sentimental loner-and-dog tale weakened by bloat and stock acting, but the lovable Labrador carries it."
+      },
+      {
+        "outlet": "Behindwoods",
+        "critic": null,
+        "url": "https://m.behindwoods.com/malayalam-movies/777-charlie/777-charlie-review.html",
+        "rating": "3/5",
+        "verdict": "sahi",
+        "gist": "Considers it an emotional, unpretentious and meaningful film and recommends watching it."
+      },
+      {
+        "outlet": "IBTimes India",
+        "critic": "Jayalakshmi K",
+        "url": "https://ibtimes.co.in/love-dog-777-charlie-movie-review-849527",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Appreciates the heartfelt dog story and craft, but finds the violent drug-mafia subplot hard to justify."
+      },
+      {
+        "outlet": "Deccan Herald",
+        "critic": "Tini Sara Anien",
+        "url": "https://www.deccanherald.com/entertainment/entertainment-news/777-charlie-review-a-pawsome-film-with-a-wave-of-emotions-1116902.html",
+        "rating": "4/5",
+        "verdict": "sahi",
+        "gist": "Describes an emotionally rich family film that stands apart from the usual fare."
+      }
+    ],
     "seedAudience": {
       "sahi": 2092,
       "nahi": 428
@@ -483,9 +1245,59 @@
     "runtime": "2h 18m",
     "synopsis": "A loving recreation of how a young filmmaker made Pather Panchali against every odd.",
     "critics": {
-      "sahi": 36,
-      "nahi": 23
+      "sahi": 3,
+      "nahi": 3
     },
+    "criticReviews": [
+      {
+        "outlet": "The Wire (Livewire)",
+        "critic": "Ajanta Dutt",
+        "url": "https://livewire.thewire.in/?p=42847",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "A moving tribute showing Ray as a determined dreamer, with some questions over its historical liberties."
+      },
+      {
+        "outlet": "Scroll.in",
+        "critic": "Nandini Ramnath",
+        "url": "https://scroll.in/reel/1023128/aparajito-and-the-mystery-of-the-renamed-filmmaker",
+        "rating": null,
+        "verdict": "nahi",
+        "gist": "Brave subject, but a reverent tone and invented names make it safe and predictable, showing how not why."
+      },
+      {
+        "outlet": "Outlook India",
+        "critic": "Rituparna Roy",
+        "url": "https://www.outlookindia.com/culture-society/resurrection-a-film-about-the-making-of-a-pioneering-classic-what-s-there-not-to-like--weekender_story-200460",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "A fan-like, affectionate tribute with faithful scene recreations, slightly weakened by lecture-style monologues and renamed people."
+      },
+      {
+        "outlet": "The Citizen",
+        "critic": "Shoma A. Chatterji",
+        "url": "https://www.thecitizen.in/index.php/en/newsdetail/index/14/21899/aparajito-a-ray-of-memory",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Admires the period recreation and lead performances; a dream sequence and staged interview thread weaken it."
+      },
+      {
+        "outlet": "Film Fugitives",
+        "critic": "Shovan Roy",
+        "url": "https://fugitives.com/aparajito-review-2022-indian-bengali-film-anik-datta/",
+        "rating": null,
+        "verdict": "nahi",
+        "gist": "Mostly disappointing: good casting and visuals, but changed names, weak storytelling and lost focus."
+      },
+      {
+        "outlet": "Film Companion",
+        "critic": "Sankhayan Ghosh",
+        "url": "https://www.filmcompanion.in/reviews/aparajito-bengali-movie-review-is-a-cosmetic-banal-film-about-the-making-of-a-masterpiece-satyajit-ray-anik-dutta-jeetu-kamal",
+        "rating": null,
+        "verdict": "nahi",
+        "gist": "Dismisses it as superficial and overly cautious, a dull account of the making of a classic."
+      }
+    ],
     "seedAudience": {
       "sahi": 539,
       "nahi": 126
@@ -520,9 +1332,67 @@
     "runtime": "2h 17m",
     "synopsis": "Six estranged sisters reunite to enter a Mangalagaur dance competition and rediscover themselves.",
     "critics": {
-      "sahi": 49,
-      "nahi": 16
+      "sahi": 6,
+      "nahi": 1
     },
+    "criticReviews": [
+      {
+        "outlet": "Scroll.in",
+        "critic": "Nandini Ramnath",
+        "url": "https://scroll.in/reel/1051599/baipan-bhari-deva-review-a-stirring-ode-to-sisterhood",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Emotionally moving family drama with sharp writing and strong performances, though staging and tone are uneven."
+      },
+      {
+        "outlet": "Rediff.com",
+        "critic": "Nitin Sathe",
+        "url": "https://www.rediff.com/movies/review/baipan-bhari-deva-review-worth-a-watch/20230720.htm",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Engaging, well acted and ably directed, with a slow start that could have been trimmed."
+      },
+      {
+        "outlet": "Urbanly",
+        "critic": "Saurav Mahind",
+        "url": "https://www.urbanly.in/pune/?p=9596",
+        "rating": "3/5",
+        "verdict": "sahi",
+        "gist": "Melodramatic sisterhood story mainly for middle-aged women; fine performances offset a weak script and plain technicals."
+      },
+      {
+        "outlet": "Popcorn Reviewss",
+        "critic": "Farhad Dalal",
+        "url": "https://popcornreviewss.com/?p=34234",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Warm, well-acted celebration of womanhood that treats middle-aged women's issues thoughtfully, if occasionally too melodramatic."
+      },
+      {
+        "outlet": "High on Cinemaa",
+        "critic": "Sameer Talawdekar",
+        "url": "https://highoncinemaa.com/?p=19778",
+        "rating": "2/5",
+        "verdict": "nahi",
+        "gist": "Finds the story generic and loose, yet a warm family outing whose emotional pull explains its box-office run."
+      },
+      {
+        "outlet": "The Times of India",
+        "critic": null,
+        "url": "https://timesofindia.indiatimes.com/entertainment/marathi/movie-reviews/baipan-bhari-deva/movie-review/101393992.cms",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Some scenes feel stretched, but the performances make up for the gaps."
+      },
+      {
+        "outlet": "Maharashtra Times",
+        "critic": "Kalpeshraj Kubal",
+        "url": "https://maharashtratimes.com/entertainment/movie-reviews/baipan-bhari-deva/moviereview/101389360.cms",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Rated positively as a worthwhile watch for its ensemble and relatable women-centred story."
+      }
+    ],
     "seedAudience": {
       "sahi": 893,
       "nahi": 78
@@ -557,14 +1427,72 @@
     "runtime": "5 seasons",
     "synopsis": "An engineering graduate reluctantly takes a job as secretary of a panchayat office in a remote village.",
     "critics": {
-      "sahi": 39,
-      "nahi": 8
+      "sahi": 6,
+      "nahi": 1
     },
+    "criticReviews": [
+      {
+        "outlet": "Film Companion",
+        "critic": "Rahul Desai",
+        "url": "https://www.filmcompanion.in/features/panchayat-review-a-flawless-tvf-show-that-reclaims-rural-india-from-the-movies",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Season 1: calls it nearly flawless, with a fine ensemble and writing that never turns villagers into caricatures."
+      },
+      {
+        "outlet": "Scroll",
+        "critic": "Nandini Ramnath",
+        "url": "https://scroll.in/reel/958066/panchayat-review-rural-india-is-a-jolly-good-place-in-this-comedy-of-manners",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Season 1: charming and well acted, though its gentle comedy can feel slight and avoids real tension."
+      },
+      {
+        "outlet": "The Quint",
+        "critic": "Tanisha Bagchi",
+        "url": "https://www.thequint.com/entertainment/hot-on-web/panchayat-neena-gupta-raghubir-yadav-jitendra-kumar-amazon-prime-review",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Season 1: warm village-life comedy with a solid cast, held back only by occasionally sluggish pacing."
+      },
+      {
+        "outlet": "Rolling Stone India",
+        "critic": "Jessica Xalxo",
+        "url": "https://rollingstoneindia.com/panchayat-review-effortlessly-entertaining-portrait-of-village-governance",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Season 1: quirky characters and easy humour offset a loose plot, making it a pleasant watch."
+      },
+      {
+        "outlet": "Outlook India",
+        "critic": "Snigdha Nalini",
+        "url": "https://outlookindia.com/art-entertainment/movie-review/panchayat-3-on-amazon-prime-video-review-jitendra-kumar-starrer-will-find-a-way-to-grow-on-you-despite-its-lousy-pacing",
+        "rating": "3/5",
+        "verdict": "sahi",
+        "gist": "Season 3: still likeable and well acted, but baggy editing and thin characters leave it below earlier seasons."
+      },
+      {
+        "outlet": "The Tribune",
+        "critic": "Nonika Singh",
+        "url": "https://www.tribuneindia.com/news/movie-review/panchayat-rules-season-4-a-winner-too",
+        "rating": "3/5",
+        "verdict": "sahi",
+        "gist": "Season 4: keeps the strengths of the show with a strong cast, though the humour is more subdued."
+      },
+      {
+        "outlet": "The Hollywood Reporter India",
+        "critic": "Suchin Mehrotra",
+        "url": "https://www.hollywoodreporterindia.com/amp/story/thr-video/thr-reviews/panchayat-season-4-web-series-review-suchin-mehrotra-thr-india",
+        "rating": null,
+        "verdict": "nahi",
+        "gist": "Season 4: finds the charm wearing thin, leaning on recycled plots and formula like an extended earlier season."
+      }
+    ],
     "seedAudience": {
       "sahi": 2258,
       "nahi": 565
     },
-    "trending": 92,
+    "trending": 89,
     "poster": {
       "bg": "#40531b",
       "fg": "#f0c75e",
@@ -594,9 +1522,67 @@
     "runtime": "1 season",
     "synopsis": "The rise and fall of stockbroker Harshad Mehta and the securities scam that shook India's markets.",
     "critics": {
-      "sahi": 34,
-      "nahi": 4
+      "sahi": 6,
+      "nahi": 1
     },
+    "criticReviews": [
+      {
+        "outlet": "The News Minute",
+        "critic": "Saraswati Datar",
+        "url": "https://www.thenewsminute.com/article/scam-1992-harshad-mehta-story-review-hugely-watchable-tale-ambition-and-greed-135077",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Gripping, well-made series worth watching, though it under-explores the protagonist's motives and his family's side."
+      },
+      {
+        "outlet": "The Quint",
+        "critic": "Shefali Deshpande",
+        "url": "https://www.thequint.com/entertainment/hot-on-web/scam-1992-harshal-mehta-hansal-mehta-show",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Gripping and visually striking, framing Mehta's rise and fall as an indictment of a corrupt system."
+      },
+      {
+        "outlet": "Bollywood Hungama",
+        "critic": null,
+        "url": "https://www.bollywoodhungama.com/news/features/web-series-review-scam-1992/",
+        "rating": "4/5",
+        "verdict": "sahi",
+        "gist": "Dense and jargon-heavy but worthwhile, thanks to strong writing, performances and music despite slow patches."
+      },
+      {
+        "outlet": "The Tribune",
+        "critic": null,
+        "url": "https://www.tribuneindia.com/news/movie-review/scam-1992-captures-the-complex-yet-fascinating-journey-of-harshad-mehta-157507/amp",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Engaging, well-acted long-form series with a strong take on its subject, though it drags in places."
+      },
+      {
+        "outlet": "Indian Link",
+        "critic": "Vinayak Chakravorty (IANS)",
+        "url": "https://indianlink.com.au/features/review-scam-1992-the-harshad-mehta-story-sonyliv",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Market jargon sometimes weighs it down, yet it works as a financial thriller, if shallow on Mehta's mindset."
+      },
+      {
+        "outlet": "Scroll",
+        "critic": "Nandini Ramnath",
+        "url": "https://scroll.in/reel/975277/scam-1992-the-harshad-mehta-story-review-web-series-resurrects-the-big-bull-of-dalal-street",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Gripping while it sticks to the documented fraud, but loses footing once it turns sympathetic and blames the system."
+      },
+      {
+        "outlet": "Film Companion",
+        "critic": "Prathyush Parasuraman",
+        "url": "https://www.filmcompanion.in/streaming/scam-1992-web-series-review-sonyliv-harshad-mehta-hansal-mehta-sympathetic-overlong-portrait-of-capitalist-greed-sensex-stock-market",
+        "rating": null,
+        "verdict": "nahi",
+        "gist": "A sympathetic but overlong portrait of Mehta; a mixed take."
+      }
+    ],
     "seedAudience": {
       "sahi": 2635,
       "nahi": 359
@@ -631,14 +1617,72 @@
     "runtime": "3 seasons",
     "synopsis": "A middle-class man secretly works as an intelligence officer while trying to keep his family life afloat.",
     "critics": {
-      "sahi": 43,
-      "nahi": 9
+      "sahi": 5,
+      "nahi": 2
     },
+    "criticReviews": [
+      {
+        "outlet": "The News Minute",
+        "critic": "Hemanth Kumar C R",
+        "url": "https://www.thenewsminute.com/article/family-man-review-manoj-bajpayee-shines-uneven-series-terror-109358",
+        "rating": null,
+        "verdict": "nahi",
+        "gist": "Season 1: uneven overall, with Bajpayee its best asset, though it gets engaging once it finds its rhythm."
+      },
+      {
+        "outlet": "The Quint",
+        "critic": "Stutee Ghosh",
+        "url": "https://www.thequint.com/entertainment/movie-reviews/the-family-man-review-manoj-bajpayee-gul-panag-amazon-prime-video",
+        "rating": "4.5/5",
+        "verdict": "sahi",
+        "gist": "Season 1: compelling, well-acted thriller whose everyman take on an intelligence officer makes it a strong watch."
+      },
+      {
+        "outlet": "Film Companion",
+        "critic": "Rahul Desai",
+        "url": "https://www.filmcompanion.in/the-family-man-review-by-rahul-desai-manoj-bajpayee-amazon-prime-video",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Season 1: a smart spy story that stays true to its everyman hero."
+      },
+      {
+        "outlet": "Deccan Herald",
+        "critic": null,
+        "url": "https://deccanherald.com/entertainment/the-family-man-season-2-series-review-manoj-bajpayee-starrer-is-a-masterpiece-993624.html",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Season 2: hails the Bajpayee-led show as a masterpiece."
+      },
+      {
+        "outlet": "Khaleej Times",
+        "critic": "Ambica Sachin",
+        "url": "https://khaleejtimes.com/bollywood/the-family-man-season-2-review-manoj-bajpayee-and-samantha-akkineni-power-this-riveting-series",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Season 2: strong blend of family drama and espionage, weakened by a thin wife character and slow stretches."
+      },
+      {
+        "outlet": "Scroll",
+        "critic": "Nandini Ramnath",
+        "url": "https://scroll.in/reel/1088604/the-family-man-s3-review-srikant-tiwari-is-on-the-run-and-its-hard-to-keep-up",
+        "rating": null,
+        "verdict": "nahi",
+        "gist": "Season 3: charm and performances persist, but the sprawling plot is hard to follow and family drama feels forced."
+      },
+      {
+        "outlet": "India TV News",
+        "critic": null,
+        "url": "https://www.indiatvnews.com/entertainment/movie-review/the-family-man-season-3-review-manoj-bajpayee-1139",
+        "rating": "3/5",
+        "verdict": "sahi",
+        "gist": "Season 3: a little weaker than earlier seasons, still lifted by Bajpayee."
+      }
+    ],
     "seedAudience": {
       "sahi": 1882,
       "nahi": 471
     },
-    "trending": 91,
+    "trending": 88,
     "poster": {
       "bg": "#1d3557",
       "fg": "#e76f51",
@@ -668,14 +1712,72 @@
     "runtime": "3 seasons",
     "synopsis": "Students in Kota, India's coaching capital, chase IIT dreams under the guidance of a beloved teacher.",
     "critics": {
-      "sahi": 29,
-      "nahi": 3
+      "sahi": 3,
+      "nahi": 4
     },
+    "criticReviews": [
+      {
+        "outlet": "The Quint",
+        "critic": "Shefali Deshpande",
+        "url": "https://www.thequint.com/entertainment/movie-reviews/netflix-kota-factory-season-2-review-jitendra-kumar-ranjan-raj-alam-khan",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Season 2: considers it a superb, highly recommended show about accepting who you are."
+      },
+      {
+        "outlet": "Filmibeat",
+        "critic": "Sanyukta Thakare",
+        "url": "https://filmibeat.com/television/web-series/kota-factory-season-2-review-netflix-iit-aspirants-attempts-to-acknowledge-the-toxic-culture-321721.html",
+        "rating": "2.5/5",
+        "verdict": "nahi",
+        "gist": "Season 2: middling drama that discusses toxic study culture at length without real growth in characters."
+      },
+      {
+        "outlet": "Deccan Herald",
+        "critic": null,
+        "url": "https://www.deccanherald.com/entertainment/kota-factory-2-series-review-fails-to-live-up-to-expectations-1033726.html",
+        "rating": "2.5/5",
+        "verdict": "nahi",
+        "gist": "Season 2: falls short of expectations; not a must-watch."
+      },
+      {
+        "outlet": "Film Companion",
+        "critic": "Rahul Desai",
+        "url": "https://www.filmcompanion.in/reviews/streaming-reviews/kota-factory-3-review-is-jeetu-bhaiya-kotas-taylor-swift-netflix",
+        "rating": null,
+        "verdict": "nahi",
+        "gist": "Season 3: disappointed by its fan-service focus on Jeetu Bhaiya, glossing over Kota's coaching pressures."
+      },
+      {
+        "outlet": "Outlook India",
+        "critic": "Snigdha Nalini",
+        "url": "https://www.outlookindia.com/art-entertainment/movie-review/kota-factory-3-on-netflix-review-jitendra-kumar-and-tillotama-shomes-human-performances-fails-to-save-this-preachy-show",
+        "rating": "1.5/5",
+        "verdict": "nahi",
+        "gist": "Season 3: good acting cannot rescue a script that moralises too much."
+      },
+      {
+        "outlet": "Pinkvilla",
+        "critic": "Rishil Jogani",
+        "url": "https://www.pinkvilla.com/entertainment/news/kota-factory-season-3-review-jitendra-kumars-examination-based-dramedy-passes-with-distinction-marks-1318708",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Season 3: calls it the series' strongest instalment so far despite some formulaic moments."
+      },
+      {
+        "outlet": "India TV News",
+        "critic": null,
+        "url": "https://www.indiatvnews.com/entertainment/movie-review/kota-factory-season-3-perfect-goodbye-to-almost-perfect-storyline-jitendra-kumar-aces-while-tillotama-shome-rocks-884",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Season 3: a near-perfect goodbye, with praise for Jitendra Kumar and Tillotama Shome."
+      }
+    ],
     "seedAudience": {
       "sahi": 2599,
       "nahi": 289
     },
-    "trending": 89,
+    "trending": 86,
     "poster": {
       "bg": "#2a4d3a",
       "fg": "#d9c27a",
@@ -704,9 +1806,59 @@
     "runtime": "2 seasons",
     "synopsis": "Two policemen hunt a sex worker's killer with only a fake address to go on.",
     "critics": {
-      "sahi": 19,
-      "nahi": 11
+      "sahi": 5,
+      "nahi": 1
     },
+    "criticReviews": [
+      {
+        "outlet": "Onmanorama",
+        "critic": "Vishnu Muraleedharan",
+        "url": "https://www.onmanorama.com/entertainment/movie-reviews/2023/06/23/kerala-crime-files-review-lal-aju-varghese-thriller-ahammed-khabeer.html",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Tightly paced, well-acted soft police procedural, with a climax weaker than it could be. Season 1."
+      },
+      {
+        "outlet": "The South First",
+        "critic": "Arjun Ramachandran",
+        "url": "https://thesouthfirst.com/entertainment/kerala-crime-files-web-series-review/",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Grounded Kochi murder thriller that handles its characters with care, though the police plot is conventional. Season 1."
+      },
+      {
+        "outlet": "Film Companion",
+        "critic": "Harshini S V",
+        "url": "https://www.filmcompanion.in/reviews/streaming-reviews/kerala-crime-files-review-a-well-made-police-procedural-drama-that-gradually-grows-on-you-lal-aju-varghese-hesham-abdul-wahab",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Slow-burn procedural that frustrates early but rewards patient viewers with realism. Season 1."
+      },
+      {
+        "outlet": "The Week",
+        "critic": "Ritcha George",
+        "url": "https://www.theweek.in/review/movies/2023/06/24/kerala-crime-files-review-a-realistic-police-procedural.html",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Straightforward plot still hooks, with police officers given personal lives and a solid cast. Season 1."
+      },
+      {
+        "outlet": "Oneindia",
+        "critic": "Prakash KL",
+        "url": "https://www.oneindia.com/entertainment/kerala-crime-files-season-2-review-whats-good-whats-bad-in-malayalam-series-find-out-7777795.html",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Slow-burning, character-driven crime series that rewards patience with good performances and an emotional ending. Season 2."
+      },
+      {
+        "outlet": "The Hollywood Reporter India",
+        "critic": "Prathyush Parasuraman",
+        "url": "https://www.hollywoodreporterindia.com/reviews/streaming/kerala-crime-files-season-2-review-patient-storytelling-becomes-lethargic-in-this-follow-up-season",
+        "rating": null,
+        "verdict": "nahi",
+        "gist": "Deliberate pacing turns sluggish as the case sprawls and characters are neglected; the finale feels accidental. Season 2."
+      }
+    ],
     "seedAudience": {
       "sahi": 879,
       "nahi": 562
@@ -716,6 +1868,314 @@
       "bg": "#3d1f5c",
       "fg": "#f2b84b",
       "motif": 1
+    }
+  },
+  {
+    "id": "kantara-chapter-1",
+    "title": "Kantara: Chapter 1",
+    "type": "movie",
+    "language": "Kannada",
+    "year": 2025,
+    "release": "2025-10-02",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Drama"
+    ],
+    "director": "Rishab Shetty",
+    "cast": [
+      "Rishab Shetty",
+      "Rukmini Vasanth",
+      "Jayaram",
+      "Gulshan Devaiah"
+    ],
+    "runtime": "2h 49m",
+    "synopsis": "In a mythic coastal past, a fearless tribal leader defends his people and their sacred forest from a scheming kingdom.",
+    "critics": {
+      "sahi": 7,
+      "nahi": 1
+    },
+    "criticReviews": [
+      {
+        "outlet": "Pinkvilla",
+        "critic": "Goutham S",
+        "url": "https://www.pinkvilla.com/entertainment/south/kantara-chapter-1-review-rishab-shettys-final-transformation-as-chamundi-will-leave-you-breathless-rukmini-vasanth-suprises-1397366",
+        "rating": "4/5",
+        "verdict": "sahi",
+        "gist": "Calls it a worthy prequel that deepens the mythology, though a slow, comedy-heavy first half drags."
+      },
+      {
+        "outlet": "The News Minute",
+        "critic": "Swaroop Kodur",
+        "url": "https://www.thenewsminute.com/amp/story/flix/kantara-chapter-1-rishab-shettys-prequel-is-rich-in-theme-cluttered-in-execution",
+        "rating": null,
+        "verdict": "nahi",
+        "gist": "Finds big ideas squeezed by rushed storytelling, leaving mainly a visual spectacle."
+      },
+      {
+        "outlet": "The Hollywood Reporter India",
+        "critic": "Sruthi Ganapathy Raman",
+        "url": "https://www.hollywoodreporterindia.com/reviews/theatrical/kantara-chapter-1-movie-review-rishab-shetty-sparkles-in-an-intricate-crammed-prequel",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Admires the ambition, beauty and lead performance but feels the plot is overloaded and characters thin."
+      },
+      {
+        "outlet": "Bollywood Hungama",
+        "critic": null,
+        "url": "https://www.bollywoodhungama.com/movie/kantara-legend-chapter-1/critic-review/kantara-legend-chapter-1-movie-review/kantara-a-legend-chapter-1-is-an-experience/",
+        "rating": "4/5",
+        "verdict": "sahi",
+        "gist": "Praises the immersive scale, direction and climax, while noting weak songs, tiny subtitles and a trimmable first half."
+      },
+      {
+        "outlet": "Scroll",
+        "critic": "Nandini Ramnath",
+        "url": "https://scroll.in/reel/1087048/kantara-chapter-1-review-a-wooooooaaaav-worthy-tale-of-enchantment",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Finds the prequel more ambitious than the original with an engrossing world, though long and crowded."
+      },
+      {
+        "outlet": "Free Press Journal",
+        "critic": "Satish Sundaresan",
+        "url": "https://www.freepressjournal.in/entertainment/kantara-chapter-1-review-rishab-shetty-rukmini-vasanth-jayaram-show-what-it-means-to-carry-a-legacy-forward",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Recommends watching it in a theatre for its immersive spectacle despite slow stretches and forced humour."
+      },
+      {
+        "outlet": "The Quint",
+        "critic": "Suchin Mehrotra",
+        "url": "https://www.thequint.com/entertainment/movie-reviews/kantara-chapter-1-review-rishab-shetty",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Visually dazzling, but spectacle outweighs emotion, with a sluggish finish and some shaky CGI."
+      },
+      {
+        "outlet": "Outlook India",
+        "critic": "Sakshi Salil Chavan",
+        "url": "https://www.outlookindia.com/art-entertainment/movie-review/kantara-the-legend-chapter-1-review-a-feast-for-the-eyes-yet-emotionally-elusive-2",
+        "rating": "3/5",
+        "verdict": "sahi",
+        "gist": "Lavish visuals and folklore with good supporting work, but a busy plot and thin emotional core."
+      }
+    ],
+    "seedAudience": {
+      "sahi": 1805,
+      "nahi": 423
+    },
+    "trending": 100,
+    "poster": {
+      "bg": "#0f4c5c",
+      "fg": "#f6ae2d",
+      "motif": 2
+    }
+  },
+  {
+    "id": "lokah-chapter-1",
+    "title": "Lokah Chapter 1: Chandra",
+    "type": "movie",
+    "language": "Malayalam",
+    "year": 2025,
+    "release": "2025-08-28",
+    "genres": [
+      "Superhero",
+      "Fantasy",
+      "Action"
+    ],
+    "director": "Dominic Arun",
+    "cast": [
+      "Kalyani Priyadarshan",
+      "Naslen",
+      "Sandy",
+      "Chandu Salim Kumar"
+    ],
+    "runtime": "2h 30m",
+    "synopsis": "In Bengaluru, a mysterious woman with folklore-rooted powers hides her nature while a curious neighbour uncovers her secret.",
+    "critics": {
+      "sahi": 6,
+      "nahi": 2
+    },
+    "criticReviews": [
+      {
+        "outlet": "The Hollywood Reporter India",
+        "critic": "Sruthi Ganapathy Raman",
+        "url": "https://www.hollywoodreporterindia.com/reviews/theatrical/lokah-chapter-1-chandra-movie-review-kalyani-priyadarshans-superhero-outing-is-visually-and-narratively-striking",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "An engaging, thoughtful superhero story with strong visuals and folklore roots, though the second act sags."
+      },
+      {
+        "outlet": "Onmanorama",
+        "critic": "Swathi P Ajith",
+        "url": "https://www.onmanorama.com/entertainment/movie-reviews/2025/08/28/lokah-part-one-chandra-movie-review-dominic-arun-kalyani-priyadarshan-naslen.html",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Visually striking Kerala-folklore origin story that uses familiar beats and loses pace after the interval."
+      },
+      {
+        "outlet": "Pinkvilla",
+        "critic": "Goutham S",
+        "url": "https://www.pinkvilla.com/entertainment/south/lokah-chapter-1-chandra-review-kalyani-priyadarshans-film-is-a-bold-beautiful-blend-of-superhero-magic-that-redefines-the-genre-1398141",
+        "rating": "4/5",
+        "verdict": "sahi",
+        "gist": "Original, well-made Indian superhero film that occasionally leans on genre tropes but still feels fresh."
+      },
+      {
+        "outlet": "Outlook India",
+        "critic": "Sakshi Salil Chavan",
+        "url": "https://www.outlookindia.com/art-entertainment/movie-review/lokah-chapter-1-chandra-review-a-masterclass-in-worldbuilding-franchise-debuts",
+        "rating": "4/5",
+        "verdict": "sahi",
+        "gist": "Character-driven myth fantasy with a lived-in Bengaluru setting and a weighty heroine, though ideas are not all new."
+      },
+      {
+        "outlet": "The News Minute",
+        "critic": "Sukanya Shaji",
+        "url": "https://www.thenewsminute.com/flix/lokah-kalyani-priyadarshan-claims-her-cape-as-malayalam-cinemas-first-woman-superhero",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Sees a milestone for Malayalam cinema, lauding the lead performance, world-building and the promise of a wider universe."
+      },
+      {
+        "outlet": "Esquire India",
+        "critic": "Rudra Mulmule",
+        "url": "https://www.esquireindia.co.in/entertainment/at-the-movies/review-of-lokah-chapter-1-chandra-directed-by-dominic-arun-and-produced-by-dulquer-salmaan",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "A moody slow-burn origin story with a standout lead and striking visuals, but uneven pacing and coherence."
+      },
+      {
+        "outlet": "Gulte",
+        "critic": "Satya",
+        "url": "https://www.gulte.com/moviereviews/368846/lokah-chapter-1-chandra-review",
+        "rating": "2.75/5",
+        "verdict": "nahi",
+        "gist": "Lively, well-crafted franchise opener with humour and visuals, yet the protagonist lacks emotional pull or clear purpose."
+      },
+      {
+        "outlet": "Deccan Herald",
+        "critic": null,
+        "url": "https://www.deccanherald.com/entertainment/lokah-chapter-1-chandra-movie-review-folklore-with-fangs-3714387",
+        "rating": "2.5/5",
+        "verdict": "nahi",
+        "gist": "Ambitious and atmospheric with good cameos and score, but riddled with plot holes."
+      }
+    ],
+    "seedAudience": {
+      "sahi": 2071,
+      "nahi": 394
+    },
+    "trending": 99,
+    "poster": {
+      "bg": "#5c2a1f",
+      "fg": "#f4d58d",
+      "motif": 3
+    }
+  },
+  {
+    "id": "saiyaara",
+    "title": "Saiyaara",
+    "type": "movie",
+    "language": "Hindi",
+    "year": 2025,
+    "release": "2025-07-18",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Musical"
+    ],
+    "director": "Mohit Suri",
+    "cast": [
+      "Ahaan Panday",
+      "Aneet Padda",
+      "Varun Badola",
+      "Rajesh Kumar",
+      "Geeta Agarwal Sharma",
+      "Alam Khan"
+    ],
+    "runtime": "2h 36m",
+    "synopsis": "A troubled young musician and a gifted lyricist fall in love while her health quietly threatens their future.",
+    "critics": {
+      "sahi": 6,
+      "nahi": 2
+    },
+    "criticReviews": [
+      {
+        "outlet": "Bollywood Hungama",
+        "critic": null,
+        "url": "https://www.bollywoodhungama.com/movie/saiyaara/critic-review/saiyaara-movie-review/saiyaara-is-a-captivating-cinematic-experience/",
+        "rating": "4/5",
+        "verdict": "sahi",
+        "gist": "A moving music-led love story with polished direction and strong leads, though the plot echoes Suri's older films."
+      },
+      {
+        "outlet": "Scroll",
+        "critic": "Nandini Ramnath",
+        "url": "https://scroll.in/reel/1084457/saiyaara-review-a-romance-as-soaring-as-it-is-downbeat",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "A melancholic romance built from familiar tropes that still works through sincerity and craft."
+      },
+      {
+        "outlet": "Pinkvilla",
+        "critic": "Rishil Jogani",
+        "url": "https://www.pinkvilla.com/entertainment/reviews/saiyaara-review-mohit-suri-gifts-ahaan-panday-and-aneet-padda-a-dream-debut-in-his-intense-love-story-1394012",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Polished romantic drama with strong leads and a memorable soundtrack, though the story is predictable."
+      },
+      {
+        "outlet": "Outlook India",
+        "critic": "Debanjan Dhar",
+        "url": "https://www.outlookindia.com/art-entertainment/saiyaara-review-ahaan-panday-and-aneet-padda-strain-to-distinguish-rudderless-melodrama",
+        "rating": null,
+        "verdict": "nahi",
+        "gist": "Calls it a tired, imitative melodrama running on romance clichés with little emotional heat, despite flashes from the leads."
+      },
+      {
+        "outlet": "The Tribune",
+        "critic": "Mona",
+        "url": "https://www.tribuneindia.com/news/movie-review/tender-love-story-finally",
+        "rating": "3/5",
+        "verdict": "sahi",
+        "gist": "Sincere, song-led romance with promising newcomers, undermined by an abrupt twist and slow pacing."
+      },
+      {
+        "outlet": "Free Press Journal",
+        "critic": "Murtuza Iqbal",
+        "url": "https://www.freepressjournal.in/entertainment/saiyaara-review-mohit-suri-yrf-give-us-the-romantic-film-we-were-craving-for-ahaan-panday-aneet-padda-have-nailed-it",
+        "rating": "3.5/5",
+        "verdict": "sahi",
+        "gist": "Finds it a strong, emotional musical romance that fills a need for heartfelt love stories."
+      },
+      {
+        "outlet": "The Hollywood Reporter India",
+        "critic": "Rahul Desai",
+        "url": "https://www.hollywoodreporterindia.com/amp/story/reviews/theatrical/saiyaara-movie-review-ahaan-panday-aneet-padda-in-a-love-story-to-remember",
+        "rating": null,
+        "verdict": "sahi",
+        "gist": "Considers it Suri's most accomplished work, an old-fashioned tearjerker carried by its two fresh leads."
+      },
+      {
+        "outlet": "Gulf News",
+        "critic": "Manjusha Radhakrishnan",
+        "url": "https://gulfnews.com/entertainment/bollywood/saiyaara-movie-review-ahaan-pandays-debut-is-drenched-in-drama-guitars-and-gen-z-tears-1.500204515",
+        "rating": "2/5",
+        "verdict": "nahi",
+        "gist": "Polished and sincere, but emotional scenes fall flat and the debutant leads cannot yet carry the weight."
+      }
+    ],
+    "seedAudience": {
+      "sahi": 2422,
+      "nahi": 155
+    },
+    "trending": 98,
+    "poster": {
+      "bg": "#24324a",
+      "fg": "#c8553d",
+      "motif": 4
     }
   }
 ]
