@@ -11,7 +11,7 @@ const palettes = [['#7a1f2b','#e8a33d'],['#1d3557','#e76f51'],['#2a4d3a','#d9c27
 const trendingOrder = ['kantara-chapter-1','lokah-chapter-1','saiyaara','pushpa-2','stree-2','laapataa-ladies','maharaja','manjummel-boys','12th-fail','premalu','aavesham','panchayat','the-family-man','jawan','kota-factory'];
 const out = src.map((t, i) => {
   const cp = pick(t.id, 'c', band[t.reception] || band.positive), ap = pick(t.id, 'a', band[t.audience] || band.positive);
-  const cn = 28 + (h(t.id + 'n') % 45), an = 400 + (h(t.id + 'm') % 2600);
+  const cn = 28 + (h(t.id + 'n') % 45), an = 40 + (h(t.id + 'm') % 110);
   const cs = Math.round((cp / 100) * cn), as = Math.round((ap / 100) * an);
   const { reception, audience, receptionNote, ...rest } = t;
   // Critic score = share of Sahi among the real, linked critic reviews in seed/critics.json (demo counts only as fallback).

@@ -1,6 +1,6 @@
 // Generated "masala pop" posters: original art driven by poster.bg / poster.fg / poster.motif plus a hash of the title,
 // so titles that share a seed palette still get different hue, accent, gradient, motif and mirroring.
-import { esc } from './util.js';
+import { esc } from './util.js?v=e13';
 
 function hash(s) { let h = 2166136261; for (const c of String(s)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
 function rng(seed) { return () => { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; return seed / 4294967296; }; }
@@ -61,7 +61,7 @@ const MOTIFS = [
   },
   (A, F, B2, r, t) => { // 6 giant outlined initial
     const ch = (String(t.title).replace(/[^A-Za-z0-9]/g, '').slice(0, 1) || 'S');
-    return `<text x="${f1(-10 + r() * 20)}" y="225" font-family="Bricolage Grotesque,Baloo 2,sans-serif" font-weight="800" font-size="280" fill="none" stroke="${A}" stroke-width="4" opacity=".85">${esc(ch)}</text>` + C(150 + r() * 25, 50, 20, F, '.9');
+    return `<text x="${f1(-10 + r() * 20)}" y="225" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="280" fill="none" stroke="${A}" stroke-width="4" opacity=".85">${esc(ch)}</text>` + C(150 + r() * 25, 50, 20, F, '.9');
   },
   (A, F, B2, r) => { // 7 rounded tiles
     let m = ''; const off = r() < 0.5 ? 0 : 1;
@@ -92,22 +92,23 @@ function wrap(text, maxC) {
   return lines;
 }
 
-export function poster(t, { label = false, director = t.director } = {}) {
+export function poster(t, { label = false, director = t.director, pills: showPills = true } = {}) {
   const { bg = '#341458', fg = '#FFF5E8', motif = 0 } = t.poster || {};
   const h = hash(t.id || t.title), r = rng(h);
   // palette: seed bg hue-shifted and saturated per title, a pop accent picked by hash, seed fg for type
   const [bh, bs, bl] = toHsl(bg);
   const shift = ((h % 9) - 4) * 8;
-  const c1 = hsl(bh + shift, bs * 1.35 + 0.1, Math.max(0.24, bl + 0.06));
-  const c2 = hsl(bh + shift + ((h >>> 4) % 2 ? 40 : -40), bs * 1.2 + 0.1, bl * 0.55);
-  const A = ACCENTS[(h >>> 6) % ACCENTS.length];
-  const [fh, fsat, fl] = toHsl(fg);
-  const F = hsl(fh, fsat, Math.max(fl, 0.7)); // keep title type light on the dark fade
+  // one deliberate house style for every generated poster: warm ink ground, marigold art, cream type
+  void bh; void bs; void bl; void shift; void ACCENTS; void fg;
+  // bright, platform-coloured house style; the seed colour nudges the hue so two titles on one platform differ
+  const PH = { 'Prime Video': 196, 'Netflix': 356, 'JioHotstar': 228, 'SonyLIV': 280, 'ZEE5': 268 };
+  const base = PH[t.platform] ?? bh;
+  const hue = base + ((h % 7) - 3) * 6 + (bh % 30) - 15;
+  const c1 = hsl(hue - 18, 0.72, 0.46), c2 = hsl(hue + 22, 0.78, 0.2), A = '#F5B300', F = '#FFF6E2';
   const mi = (motif * 3 + ((h >>> 9) % 10)) % MOTIFS.length;
   const id = 'pp' + ++uid;
   const ang = (h >>> 11) % 4; // gradient direction
   const g = [['0', '0', '.6', '1'], ['1', '0', '.3', '1'], ['0', '1', '1', '0'], ['.5', '0', '.5', '1']][ang];
-  const art = MOTIFS[mi](A, F, c2, r, t);
   const mirror = (h >>> 5) % 2 ? ' transform="translate(200 0) scale(-1 1)"' : '';
 
   // title block (bottom up): credit line, then title lines
@@ -115,26 +116,26 @@ export function poster(t, { label = false, director = t.director } = {}) {
   const lines = wrap(main, main.length > 14 ? 10 : 9);
   const k = 0.56; // approx. glyph width / size for Bricolage 800
   const longest = Math.max(...lines.map((l) => l.length));
-  let fs = Math.min(46, 172 / (longest * k));
-  fs = Math.min(fs, (sub ? 74 : 86) / lines.length);
+  let fs = Math.min(38, 172 / (longest * k));
+  fs = Math.min(fs, (sub ? 84 : 104) / lines.length);
   const lh = fs * 0.92;
   const name = director ? String(director) : '';
   const subY = name ? 256 : 284;
   const lastY = sub ? subY - 15 : (name ? 258 : 284);
   const ys = lines.map((_, i) => lastY - (lines.length - 1 - i) * lh);
-  const tx = lines.map((l, i) => `<text x="14" y="${f1(ys[i])}" font-family="Bricolage Grotesque,Baloo 2,sans-serif" font-weight="800" font-size="${f1(fs)}" letter-spacing="-1" fill="${F}"${l.length * fs * k > 172 ? ' textLength="172" lengthAdjust="spacingAndGlyphs"' : ''}>${esc(l)}</text>`).join('');
-  const sb = sub ? `<text x="14" y="${f1(subY)}" font-family="Baloo 2,sans-serif" font-weight="700" font-size="11.5" fill="${F}" opacity=".92"${sub.length * 6 > 172 ? ' textLength="172" lengthAdjust="spacingAndGlyphs"' : ''}>${esc(sub)}</text>` : '';
+  const tx = lines.map((l, i) => `<text x="14" y="${f1(ys[i])}" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="${f1(fs)}" letter-spacing="-1" fill="${F}"${l.length * fs * k > 172 ? ' textLength="172" lengthAdjust="spacingAndGlyphs"' : ''}>${esc(l)}</text>`).join('');
+  const sb = sub ? `<text x="14" y="${f1(subY)}" font-family="Inter,Arial,sans-serif" font-weight="700" font-size="11.5" fill="${F}" opacity=".92"${sub.length * 6 > 172 ? ' textLength="172" lengthAdjust="spacingAndGlyphs"' : ''}>${esc(sub)}</text>` : '';
   // director credit: full name on its own line (never abbreviated)
-  const cr = name ? `<text x="14" y="272" font-family="Baloo 2,sans-serif" font-weight="800" font-size="7" letter-spacing="1.6" fill="${F}" opacity=".75">DIRECTED BY</text><text x="14" y="287" font-family="Baloo 2,sans-serif" font-weight="800" font-size="12" fill="${F}"${name.length * 6.3 > 172 ? ' textLength="172" lengthAdjust="spacingAndGlyphs"' : ''}>${esc(name)}</text>` : '';
+  const cr = name ? `<text x="14" y="272" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="7" letter-spacing="1.6" fill="${F}" opacity=".75">DIRECTED BY</text><text x="14" y="287" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="12" fill="${F}"${name.length * 6.3 > 172 ? ' textLength="172" lengthAdjust="spacingAndGlyphs"' : ''}>${esc(name)}</text>` : '';
   const fadeTop = Math.max(120, ys[0] - fs - 20);
 
   // top pills: language + year (never truncated: pill width follows the text), type glyph on the right
   const tag = `${String(t.language || '').toUpperCase()} · ${t.year || ''}`;
   const tw = tag.length * 6.4 + 18;
-  const pills = `<rect x="10" y="10" width="${f1(tw)}" height="21" rx="10.5" fill="#000" opacity=".42"/><text x="${f1(10 + tw / 2)}" y="24.4" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="10" letter-spacing=".8" fill="#fff">${esc(tag)}</text>` +
+  const pills = `<rect x="10" y="10" width="${f1(tw)}" height="21" rx="10.5" fill="#000" opacity=".42"/><text x="${f1(10 + tw / 2)}" y="24.4" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="10" letter-spacing=".8" fill="#fff">${esc(tag)}</text>` +
     `<rect x="164" y="10" width="26" height="21" rx="8" fill="#000" opacity=".42"/><g transform="translate(171 14.5)">${t.type === 'show' ? ICON_TV : ICON_FILM}</g>`;
 
   const a11y = label ? `role="img" aria-label="Generated poster for ${esc(t.title)}"` : 'aria-hidden="true" focusable="false"';
-  return `<svg viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice" ${a11y}><defs><linearGradient id="${id}g" x1="${g[0]}" y1="${g[1]}" x2="${g[2]}" y2="${g[3]}"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient><linearGradient id="${id}f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12041F" stop-opacity="0"/><stop offset="1" stop-color="#12041F" stop-opacity=".88"/></linearGradient></defs>` +
-    `<rect width="200" height="300" fill="url(#${id}g)"/><g${mirror}>${art}</g><rect y="${f1(fadeTop)}" width="200" height="${f1(300 - fadeTop)}" fill="url(#${id}f)"/>${pills}${tx}${sb}${cr}</svg>`;
+  return `<svg viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice" ${a11y}><defs><linearGradient id="${id}g" x1="${g[0]}" y1="${g[1]}" x2="${g[2]}" y2="${g[3]}"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient><linearGradient id="${id}f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#08080A" stop-opacity="0"/><stop offset="1" stop-color="#08080A" stop-opacity=".55"/></linearGradient><radialGradient id="${id}v" cx=".5" cy=".38" r=".75"><stop offset=".35" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".7"/></radialGradient><filter id="${id}n" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .09 0"/></filter></defs>` +
+    `<rect width="200" height="300" fill="url(#${id}g)"/><g opacity=".1" stroke="#fff" stroke-width="1">${Array.from({ length: 24 }, (_, i) => `<path d="M${i * 18 - 120} 0l160 300"/>`).join('')}</g><circle cx="${f1(40 + r() * 120)}" cy="${f1(50 + r() * 60)}" r="110" fill="#fff" opacity=".12"/><rect width="200" height="300" filter="url(#${id}n)" opacity=".55"/><rect y="${f1(fadeTop)}" width="200" height="${f1(300 - fadeTop)}" fill="url(#${id}f)"/>${showPills ? pills : ''}<rect x="14" y="${f1(ys[0] - fs - 12)}" width="22" height="3" rx="1.5" fill="${A}"/>${t.platform ? `<text x="42" y="${f1(ys[0] - fs - 8.5)}" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="8" letter-spacing="1.4" fill="${F}">${esc(String(t.platform).toUpperCase())}${t.type === 'show' ? ' · SERIES' : ''}</text>` : ''}${tx}${sb}${cr}</svg>`;
 }

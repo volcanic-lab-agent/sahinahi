@@ -27,6 +27,9 @@ fs.mkdirSync(DATA_DIR, { recursive: true });
 let db = fs.existsSync(DB_FILE) ? JSON.parse(fs.readFileSync(DB_FILE, 'utf8')) : seedDb();
 // Titles are static seed data: refresh them on every start (accounts, sessions and ratings are kept).
 db.titles = seedDb().titles;
+// Real poster images (posters/<id>.jpg, from each title's Wikipedia infobox) where available.
+const POSTERS = path.join(ROOT, 'posters');
+for (const t of db.titles) if (fs.existsSync(path.join(POSTERS, t.id + '.jpg'))) t.poster = { ...t.poster, img: `/posters/${t.id}.jpg` };
 let saveTimer = null;
 function save() {
   clearTimeout(saveTimer);
@@ -51,7 +54,7 @@ function summary(t) {
   return {
     id: t.id, title: t.title, type: t.type, platform: t.platform || null, language: t.language, year: t.year,
     release: t.release, genres: t.genres, director: t.director, poster: t.poster, trending: t.trending,
-    critic: { pct: criticPct, count: c.sahi + c.nahi }, audience: { pct: audiencePct, count: a.total }, certified,
+    critic: { pct: criticPct, count: c.sahi + c.nahi }, audience: { pct: audiencePct, exact: a.total ? Math.round((a.sahi / a.total) * 1000) / 10 : null, sahi: a.sahi, count: a.total }, certified,
   };
 }
 function detail(t, userId) {
@@ -107,11 +110,17 @@ function body(req) {
 }
 const ip = (req) => (req.headers['x-forwarded-for'] || req.socket.remoteAddress || '').split(',')[0].trim();
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
-  '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.txt': 'text/plain' };
+  '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.txt': 'text/plain', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2' };
+// Design previews: /d/, /e/, /f/ serve public-d, public-e, public-f (same API and data). Root = live skin.
+const SKINS = { d: path.join(ROOT, 'public-d'), e: path.join(ROOT, 'public-e'), f: path.join(ROOT, 'public-f') };
 function serveStatic(req, res, p) {
-  let file = path.normalize(path.join(PUBLIC, decodeURIComponent(p)));
-  if (!file.startsWith(PUBLIC)) { res.writeHead(403); return res.end(); }
-  if (!fs.existsSync(file) || fs.statSync(file).isDirectory()) file = path.join(PUBLIC, 'index.html');
+  let BASE = PUBLIC;
+  if (p.startsWith('/posters/')) { BASE = POSTERS; p = p.slice(8); }
+  else { const m = /^\/([def])(\/.*)?$/.exec(p); if (m && fs.existsSync(SKINS[m[1]])) { if (!m[2]) { res.writeHead(301, { Location: `/${m[1]}/` }); return res.end(); } BASE = SKINS[m[1]]; p = m[2]; } }
+  let file = path.normalize(path.join(BASE, decodeURIComponent(p)));
+  if (!file.startsWith(BASE)) { res.writeHead(403); return res.end(); }
+  if (BASE === POSTERS && !fs.existsSync(file)) { res.writeHead(404); return res.end(); }
+  if (!fs.existsSync(file) || fs.statSync(file).isDirectory()) file = path.join(BASE, 'index.html');
   const ext = path.extname(file);
   res.writeHead(200, { 'Content-Type': MIME[ext] || 'application/octet-stream', 'Cache-Control': ext === '.html' ? 'no-cache' : 'public, max-age=3600', ...SEC_HEADERS });
   fs.createReadStream(file).pipe(res);

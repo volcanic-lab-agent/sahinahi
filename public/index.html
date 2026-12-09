@@ -3,109 +3,131 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>SahiNahi — India's Review Index</title>
+<title>SahiNahi — Indian movie and OTT reviews, scored</title>
 <meta name="description" content="SahiNahi counts critic and audience verdicts for Indian movies and OTT shows. Sahi = fresh, Nahi = rotten. Score = % Sahi.">
-<meta name="theme-color" content="#1B0930">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
-<script type="module" src="/app.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css?v=e13">
+<script type="module" src="./app.js?v=e13"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="top" role="banner">
-  <div class="wrap top-in">
-    <a class="brand" href="#/" aria-label="SahiNahi home"><span class="s" aria-hidden="true">sahi</span><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-sahi"/></svg><span class="n" aria-hidden="true">nahi</span></a>
-    <div class="legend" aria-label="Score icons">
-      <span><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-sahi"/></svg>Sahi = fresh</span>
-      <span><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-nahi"/></svg>Nahi = rotten</span>
-    </div>
-    <nav class="desk-nav" aria-label="Main">
-      <a href="#/" data-nav="home">Home</a><a href="#/browse" data-nav="browse">Browse</a><a href="#/how" data-nav="how">How it works</a>
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <button type="button" class="ibtn menu-btn" id="menu-btn" aria-label="Open menu" aria-controls="drawer" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    <a class="logo" href="#/" aria-label="SahiNahi home"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><use href="#i-logo"/></svg><span class="logo-word" aria-hidden="true">Sahi<span>Nahi</span></span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/" data-nav="home">Home</a>
+      <a href="#/browse?type=movie" data-nav="movies">Movies</a>
+      <a href="#/browse?type=show" data-nav="shows">Series</a>
+      <a href="#/browse" data-nav="browse">Browse all</a>
+      <a href="#/how" data-nav="how">How it works</a>
     </nav>
-    <form class="search" role="search" id="search-form">
-      <label class="sr" for="q">Search titles, cast or directors</label>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg>
-      <input id="q" type="search" placeholder="Search Kantara, Panchayat, Rajinikanth…" autocomplete="off" enterkeyhint="search">
-      <kbd aria-hidden="true">/</kbd>
-    </form>
-    <span class="acct" id="acct"><button type="button" class="acct-btn" id="signin-btn">Sign in</button></span>
-  </div>
-</header>
-
-<main id="main" tabindex="-1">
-  <div id="filter-home">
-<nav class="filters wrap" id="filters" aria-label="Filter and sort titles" hidden>
-    <div class="f-type">
-      <span class="flbl" aria-hidden="true">Type</span>
-      <div class="seg" role="group" aria-label="Type">
-        <button type="button" data-type="" aria-pressed="true">All</button>
-        <button type="button" data-type="movie" aria-pressed="false">Movies</button>
-        <button type="button" data-type="show" aria-pressed="false">Shows</button>
+    <div class="search" id="search">
+      <form class="search-form" id="search-form" role="search" autocomplete="off">
+        <button type="button" class="ibtn s-back" id="s-close" aria-label="Close search"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-left"/></svg></button>
+        <label class="sr" for="q">Search titles, cast, directors or languages</label>
+        <svg class="s-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg>
+        <input id="q" type="search" placeholder="Search movies, shows, cast…" enterkeyhint="search" spellcheck="false"
+          role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sugg">
+        <button type="button" class="s-clear" id="s-clear" aria-label="Clear search" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-x"/></svg></button>
+        <kbd aria-hidden="true">/</kbd>
+      </form>
+      <div class="sugg" id="sugg-wrap" hidden>
+        <p class="sugg-h" id="sugg-h">Trending searches</p>
+        <ul id="sugg" role="listbox" aria-labelledby="sugg-h"></ul>
       </div>
     </div>
-    <div class="f-lang">
-      <span class="flbl" aria-hidden="true">Bhasha</span>
-      <div class="langs chiprow" role="group" aria-label="Language" id="langs"></div>
-    </div>
-    <div class="f-more">
-      <div class="selwrap"><label for="genre">Genre</label><select id="genre"><option value="">All genres</option></select></div>
-      <div class="selwrap"><label for="sort">Sort</label><select id="sort">
-        <option value="trending">Trending</option>
-        <option value="new">Newest</option>
-        <option value="critic">Critic Sahi %</option>
-        <option value="audience">Audience Sahi %</option>
-        <option value="title">Title A–Z</option>
-      </select></div>
-      <button type="button" class="chip cert-chip" id="cert-only" aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-cert"/></svg>Certified only</button>
-      <button type="button" class="linkbtn clear-top" id="clear-top" hidden>Clear filters</button>
-    </div>
-  </nav>
+    <button type="button" class="ibtn search-btn" id="search-btn" aria-label="Search" aria-controls="search"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg></button>
+    <div class="acct" id="acct"></div>
   </div>
-  <div id="view" aria-busy="true"><p class="loading wrap">Loading the index…</p></div>
+  <nav class="tnav" aria-label="Sections">
+    <div class="wrap"><a href="#/" data-nav="home">Home</a><a href="#/browse" data-nav="browse">Browse</a><a href="#/browse?certified=1" data-nav="cert">Certified Sahi</a><a href="#/how" data-nav="how">How it works</a></div>
+  </nav>
+</header>
+
+<dialog class="drawer" id="drawer" aria-label="Menu">
+  <div class="dr-in">
+    <div class="dr-top">
+      <a class="logo" href="#/" aria-label="SahiNahi home"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><use href="#i-logo"/></svg><span class="logo-word" aria-hidden="true">Sahi<span>Nahi</span></span></a>
+      <button type="button" class="ibtn" id="drawer-close" aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="dr-acct" id="dr-acct"></div>
+    <nav class="dr-nav" aria-label="Menu">
+      <a href="#/" data-nav="home"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-home"/></svg>Home</a>
+      <a href="#/browse?type=movie" data-nav="movies"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-film"/></svg>Movies</a>
+      <a href="#/browse?type=show" data-nav="shows"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tv"/></svg>Series</a>
+      <a href="#/browse?certified=1" data-nav="cert"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-cert"/></svg>Certified Sahi</a>
+      <a href="#/browse" data-nav="browse"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-grid"/></svg>Browse all</a>
+      <a href="#/how" data-nav="how"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-info"/></svg>How it works</a>
+      <a href="#/account" data-nav="account"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-me"/></svg>Your account</a>
+    </nav>
+    <p class="dr-h">Languages</p>
+    <div class="dr-langs" id="dr-langs"></div>
+  </div>
+</dialog>
+
+<main id="main" tabindex="-1">
+  <div id="view" aria-busy="true">
+    <div class="skel-band"><div class="wrap skel-home"><span class="sk sk-hero"></span><span class="sk sk-side"></span></div></div>
+    <div class="wrap skel-rail"><span class="sk sk-h"></span><div><span class="sk sk-card"></span><span class="sk sk-card"></span><span class="sk sk-card"></span><span class="sk sk-card"></span><span class="sk sk-card"></span><span class="sk sk-card"></span></div></div>
+    <p class="sr">Loading…</p>
+  </div>
   <p class="sr" aria-live="polite" id="live"></p>
 </main>
 
-
-<footer class="site-foot wrap" role="contentinfo">
-  <div class="foot">
-    <div class="fcard">
-      <h2 class="h4">How the score works</h2>
-      <p>A title's score is the share of reviews that call it <b>Sahi</b> (fresh, positive). Critics and audience are counted separately and never blended. Critic Sahi% comes from the linked published reviews on each title page. <a href="#/how">How scores work →</a></p>
+<footer class="foot" role="contentinfo">
+  <div class="wrap foot-in">
+    <div class="f-brand">
+      <a class="logo inv" href="#/" aria-label="SahiNahi home"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><use href="#i-logo"/></svg><span class="logo-word" aria-hidden="true">Sahi<span>Nahi</span></span></a>
+      <p>Critic and audience verdicts on Indian films and OTT series, counted into one plain number: the share who said Sahi.</p>
     </div>
-    <div class="fcard legend-f">
-      <h2 class="h4">Key</h2>
-      <span><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-sahi"/></svg><span><b>Sahi</b> <span class="deva" lang="hi">सही</span>: 60% or more said Sahi</span></span>
-      <span><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-nahi"/></svg><span><b>Nahi</b> <span class="deva" lang="hi">नहीं</span>: under 60% said Sahi</span></span>
+    <div class="f-col">
+      <h2>Explore</h2>
+      <a href="#/browse?type=movie">Movies</a><a href="#/browse?type=show">Series</a><a href="#/browse?certified=1">Certified Sahi</a><a href="#/browse?sort=new">New releases</a><a href="#/how">How it works</a>
     </div>
-    <div class="fcard rule">
-      <svg viewBox="0 0 64 64" aria-hidden="true" class="rule-ico"><use href="#i-cert"/></svg>
-      <div><h2 class="h4">Certified Sahi</h2>
-      <p id="foot-badge">Critics 85% or higher, audience 80% or higher, and at least 5 critic reviews.</p></div>
+    <div class="f-col f-key">
+      <h2>The key</h2>
+      <p><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-sahi"/></svg><span><b>Sahi</b> (fresh): 60% or more of reviews said Sahi</span></p>
+      <p><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-nahi"/></svg><span><b>Nahi</b> (rotten): under 60% said Sahi</span></p>
+      <p><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-asahi"/></svg><span>Ticket = audience score</span></p>
+      <p><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-cert"/></svg><span id="foot-badge"><b>Certified Sahi</b>: critics 85%+, audience 80%+, at least 5 critic reviews</span></p>
     </div>
   </div>
-  <div class="colophon"><span>SahiNahi — prototype. Critic scores from linked published reviews; starting audience counts are demo data.</span><a href="https://github.com/volcanic-lab-agent/sahinahi" rel="noopener">Source: github.com/volcanic-lab-agent/sahinahi</a></div>
+  <div class="wrap colophon">
+    <span>SahiNahi is a prototype. Critic Sahi % is computed from the linked published reviews on each title page; starting audience counts are demo data.</span>
+    <a href="https://github.com/volcanic-lab-agent/sahinahi" rel="noopener">Source on GitHub: volcanic-lab-agent/sahinahi</a>
+  </div>
 </footer>
 
-<nav class="tabs" aria-label="App tabs">
-  <a href="#/" data-nav="home"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-home"/></svg>Home</a>
-  <a href="#/browse" data-nav="browse"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-explore"/></svg>Browse</a>
-  <a href="#/how" data-nav="how"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-info"/></svg>How it works</a>
-  <a href="#/account" data-nav="account"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-me"/></svg>Account</a>
+<nav class="tabbar" aria-label="Quick links">
+  <a href="#/" data-nav="home"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-home"/></svg><span>Home</span></a>
+  <a href="#/browse" data-nav="browse"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-grid"/></svg><span>Browse</span></a>
+  <button type="button" id="tab-search" aria-controls="search"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg><span>Search</span></button>
+  <a href="#/browse?certified=1" data-nav="cert"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-cert"/></svg><span>Certified</span></a>
+  <a href="#/account" data-nav="account"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-me"/></svg><span>Account</span></a>
 </nav>
+
+<dialog class="sheet" id="fsheet" aria-labelledby="fs-h">
+  <div class="fs-in">
+    <div class="auth-top"><h2 id="fs-h">Filters</h2><button type="button" class="ibtn" id="fs-close" aria-label="Close filters"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+    <div id="fs-slot"></div>
+    <button type="button" class="btn primary wide" id="fs-done">Show results</button>
+  </div>
+</dialog>
 
 <dialog id="auth" aria-labelledby="auth-title">
   <form id="auth-form" novalidate>
-    <div class="grab" aria-hidden="true"><i></i></div>
     <div class="auth-top">
       <h2 id="auth-title">Sign in</h2>
-      <button type="button" class="close" id="auth-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <button type="button" class="ibtn" id="auth-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-x"/></svg></button>
     </div>
     <p class="auth-why" id="auth-why" hidden></p>
-    <div class="auth-tabs seg" role="group" aria-label="Account">
+    <div class="seg auth-tabs" role="group" aria-label="Account">
       <button type="button" data-mode="login" aria-pressed="true">Log in</button>
       <button type="button" data-mode="signup" aria-pressed="false">Sign up</button>
     </div>
@@ -116,53 +138,67 @@
     <input id="au-pass" name="password" type="password" autocomplete="current-password" required minlength="8" aria-describedby="au-pass-hint">
     <p class="hint" id="au-pass-hint">At least 8 characters</p>
     <p class="auth-err" id="auth-err" role="alert"></p>
-    <button class="submit wide" type="submit" id="auth-go">Log in</button>
+    <button class="btn primary wide" type="submit" id="auth-go">Log in</button>
     <p class="auth-switch" id="auth-switch">New here? <button type="button" class="linkbtn" data-mode="signup">Create an account</button></p>
   </form>
 </dialog>
 
 <svg width="0" height="0" class="defs" aria-hidden="true" focusable="false">
   <defs>
-    <!-- SAHI sticker: an open marigold with a tick -->
+    <!-- logo: a split disc, Sahi green and Nahi brick, with a tick -->
+    <symbol id="i-logo" viewBox="0 0 40 40">
+      <rect width="40" height="40" rx="11" fill="#111"/>
+      <path d="M20 7a13 13 0 0 0 0 26z" fill="#14804A"/>
+      <path d="M20 7a13 13 0 0 1 0 26z" fill="#B53A24"/>
+      <circle cx="20" cy="20" r="7.2" fill="#F5B300"/>
+      <path d="M16.6 20.2l2.4 2.4 4.5-4.8" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <!-- SAHI (critic): green disc with a sprouting leaf and a tick -->
     <symbol id="i-sahi" viewBox="0 0 48 48">
-      <g fill="#FFC53D" stroke="#1B0930" stroke-width="1.6">
-        <ellipse cx="24" cy="9" rx="6" ry="8"/><ellipse cx="24" cy="9" rx="6" ry="8" transform="rotate(45 24 24)"/>
-        <ellipse cx="24" cy="9" rx="6" ry="8" transform="rotate(90 24 24)"/><ellipse cx="24" cy="9" rx="6" ry="8" transform="rotate(135 24 24)"/>
-        <ellipse cx="24" cy="9" rx="6" ry="8" transform="rotate(180 24 24)"/><ellipse cx="24" cy="9" rx="6" ry="8" transform="rotate(225 24 24)"/>
-        <ellipse cx="24" cy="9" rx="6" ry="8" transform="rotate(270 24 24)"/><ellipse cx="24" cy="9" rx="6" ry="8" transform="rotate(315 24 24)"/>
-      </g>
-      <circle cx="24" cy="24" r="10.5" fill="#18E0C5" stroke="#1B0930" stroke-width="1.6"/>
-      <path d="M19 24.5l3.6 3.6L29.5 20" fill="none" stroke="#1B0930" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M27 9.5c1.2-4.6 5.4-7.4 10.6-6.6-.6 5-4.4 8.3-9.6 8.1z" fill="#36A766"/>
+      <circle cx="23" cy="26" r="18" fill="#14804A"/>
+      <path d="M14.8 26.4l5.6 5.6 11-11.6" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
     </symbol>
-    <!-- NAHI sticker: a wilted marigold with a cross -->
+    <!-- NAHI (critic): brick disc with a wilted leaf and a cross -->
     <symbol id="i-nahi" viewBox="0 0 48 48">
-      <g fill="#FF7AB0" stroke="#1B0930" stroke-width="1.6">
-        <path d="M12 26c-6 2-8 9-6 15 4-2 8-6 9-11z"/><path d="M36 26c6 2 8 9 6 15-4-2-8-6-9-11z"/>
-        <path d="M18 31c-3 4-2 10 1 14 3-3 4-8 3-12z"/><path d="M30 31c3 4 2 10-1 14-3-3-4-8-3-12z"/>
-        <path d="M24 32c-2 4-1 9 0 13 2-4 2-9 0-13z"/>
-      </g>
-      <circle cx="24" cy="22" r="12" fill="#FF3D8B" stroke="#1B0930" stroke-width="1.6"/>
-      <path d="M19.5 17.5l9 9m0-9l-9 9" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M19 8.8c-2.6-3.8-7.4-5-11.6-2.6 2 4.4 6.6 6 11 4.6z" fill="#7A3A2E"/>
+      <circle cx="25" cy="26" r="18" fill="#B53A24"/>
+      <path d="M18.4 19.4l13.2 13.2m0-13.2L18.4 32.6" stroke="#fff" stroke-width="4.4" stroke-linecap="round"/>
     </symbol>
-    <!-- CERTIFIED SAHI sticker: scalloped seal -->
+    <!-- AUDIENCE SAHI: an admit-one ticket, whole -->
+    <symbol id="i-asahi" viewBox="0 0 48 48">
+      <path d="M6 12h36a2 2 0 0 1 2 2v5.4a4.6 4.6 0 0 0 0 9.2V34a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-5.4a4.6 4.6 0 0 0 0-9.2V14a2 2 0 0 1 2-2z" fill="#14804A"/>
+      <path d="M31 13.5v21" stroke="#fff" stroke-width="1.6" stroke-dasharray="2.4 2.4" opacity=".7"/>
+      <path d="M12.6 24.4l4 4 8-8.4" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="37.6" cy="24" r="2.6" fill="#fff" opacity=".85"/>
+    </symbol>
+    <!-- AUDIENCE NAHI: the ticket torn in two -->
+    <symbol id="i-anahi" viewBox="0 0 48 48">
+      <path d="M6 13h20l-3 4 3 4-3 4 3 4-3 4 3 3H6a2 2 0 0 1-2-2v-5a4.6 4.6 0 0 0 0-9.2V15a2 2 0 0 1 2-2z" fill="#B53A24" transform="rotate(-7 15 25)"/>
+      <path d="M29 13h13a2 2 0 0 1 2 2v4.8a4.6 4.6 0 0 0 0 9.2V34a2 2 0 0 1-2 2H29l3-3-3-4 3-4-3-4 3-4z" fill="#B53A24" transform="rotate(8 36 25)"/>
+      <path d="M10 21l7 7m0-7l-7 7" stroke="#fff" stroke-width="3.2" stroke-linecap="round" transform="rotate(-7 15 25)"/>
+    </symbol>
+    <!-- CERTIFIED SAHI seal: scalloped rosette with ribbons -->
     <symbol id="i-cert" viewBox="0 0 64 64">
-      <path fill="#FFC53D" stroke="#1B0930" stroke-width="2" d="M32 2l5 5 7-2 2 7 7 2-2 7 5 5-5 5 2 7-7 2-2 7-7-2-5 5-5-5-7 2-2-7-7-2 2-7-5-5 5-5-2-7 7-2 2-7 7 2z" transform="translate(0 0)"/>
-      <circle cx="32" cy="32" r="17" fill="#FF3D8B" stroke="#1B0930" stroke-width="2"/>
-      <circle cx="32" cy="32" r="13" fill="none" stroke="#FFF5E8" stroke-width="1.2" stroke-dasharray="2 2.4"/>
-      <path d="M25 32.5l5 5 9-10" fill="none" stroke="#FFF5E8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M20 40l-7 21 8-4 5 7 5-17zM44 40l7 21-8-4-5 7-5-17z" fill="#0C5C34"/>
+      <path fill="#14804A" d="M32 2.5l4.4 3.6 5.6-1.1 2.5 5.1 5.4 1.8.2 5.7 4.4 3.6-2.2 5.3 2.2 5.3-4.4 3.6-.2 5.7-5.4 1.8-2.5 5.1-5.6-1.1-4.4 3.6-4.4-3.6-5.6 1.1-2.5-5.1-5.4-1.8-.2-5.7-4.4-3.6 2.2-5.3-2.2-5.3 4.4-3.6.2-5.7 5.4-1.8 2.5-5.1 5.6 1.1z"/>
+      <circle cx="32" cy="26.5" r="15.5" fill="none" stroke="#F5B300" stroke-width="2.4"/>
+      <path d="M24.4 26.8l5.2 5.2 10.2-10.6" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
     </symbol>
-    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
-    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></symbol>
-    <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11.5L12 4l8 7.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
-    <symbol id="i-explore" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 8.5l-2 5-5 2 2-5z" fill="currentColor"/></symbol>
-    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 11v6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.5" fill="currentColor"/></symbol>
-    <symbol id="i-me" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M4.5 20.5c1.2-4 4-5.8 7.5-5.8s6.3 1.8 7.5 5.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
-    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 22c-4.4 0-7-3-7-6.6 0-3.8 3-5.6 3.6-9.4 2.5 1.4 3.6 3.6 3.6 5.4 1-.8 1.6-2 1.7-3.4 2.6 1.8 5.1 4.6 5.1 7.6C19 19 16.4 22 12 22z" fill="currentColor"/></symbol>
-    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z" fill="currentColor"/></symbol>
-    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2.5" fill="currentColor"/><rect x="13" y="3" width="8" height="8" rx="2.5" fill="currentColor"/><rect x="3" y="13" width="8" height="8" rx="2.5" fill="currentColor"/><rect x="13" y="13" width="8" height="8" rx="4" fill="currentColor"/></symbol>
-    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M7 4h10v4a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11.5L12 4l8 7.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 4v16M16 4v16M3 9h5M3 15h5M16 9h5M16 15h5" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-tv" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 2.5l4 3.5 4-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.8" fill="none" stroke="currentColor" stroke-width="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.8" fill="none" stroke="currentColor" stroke-width="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.8" fill="none" stroke="currentColor" stroke-width="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.8" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.4" fill="currentColor"/></symbol>
+    <symbol id="i-me" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4.5 20.5c1.2-4 4-5.8 7.5-5.8s6.3 1.8 7.5 5.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17l10-10M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M4 18v-5c0-4 2-7 6-8l.8 1.8C8.4 8 7.6 9.6 7.6 12H10v6zm10 0v-5c0-4 2-7 6-8l.8 1.8c-2.4 1.2-3.2 2.8-3.2 5.2H20v6z" fill="currentColor"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
   </defs>
 </svg>
 </body>
