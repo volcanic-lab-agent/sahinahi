@@ -1,0 +1,721 @@
+[
+  {
+    "id": "rrr",
+    "title": "RRR",
+    "type": "movie",
+    "language": "Telugu",
+    "year": 2022,
+    "release": "2022-03-25",
+    "genres": [
+      "Action",
+      "Drama",
+      "History"
+    ],
+    "director": "S. S. Rajamouli",
+    "cast": [
+      "N. T. Rama Rao Jr.",
+      "Ram Charan",
+      "Alia Bhatt",
+      "Ajay Devgn"
+    ],
+    "runtime": "3h 2m",
+    "synopsis": "Two revolutionaries in 1920s India forge an unlikely friendship while fighting the British Raj.",
+    "critics": {
+      "sahi": 58,
+      "nahi": 9
+    },
+    "seedAudience": {
+      "sahi": 687,
+      "nahi": 131
+    },
+    "trending": 0,
+    "poster": {
+      "bg": "#7a1f2b",
+      "fg": "#e8a33d",
+      "motif": 0
+    }
+  },
+  {
+    "id": "jawan",
+    "title": "Jawan",
+    "type": "movie",
+    "language": "Hindi",
+    "year": 2023,
+    "release": "2023-09-07",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "director": "Atlee",
+    "cast": [
+      "Shah Rukh Khan",
+      "Nayanthara",
+      "Vijay Sethupathi",
+      "Priyamani",
+      "Sanya Malhotra"
+    ],
+    "runtime": "2h 49m",
+    "synopsis": "A man driven by a personal vendetta sets out to rectify wrongs in society, taking on a ruthless arms dealer.",
+    "critics": {
+      "sahi": 22,
+      "nahi": 35
+    },
+    "seedAudience": {
+      "sahi": 1249,
+      "nahi": 734
+    },
+    "trending": 90,
+    "poster": {
+      "bg": "#1d3557",
+      "fg": "#e76f51",
+      "motif": 1
+    }
+  },
+  {
+    "id": "12th-fail",
+    "title": "12th Fail",
+    "type": "movie",
+    "language": "Hindi",
+    "year": 2023,
+    "release": "2023-10-27",
+    "genres": [
+      "Drama",
+      "Biography"
+    ],
+    "director": "Vidhu Vinod Chopra",
+    "cast": [
+      "Vikrant Massey",
+      "Medha Shankr",
+      "Anant V Joshi",
+      "Anshumaan Pushkar",
+      "Priyanshu Chatterjee"
+    ],
+    "runtime": "2h 26m",
+    "synopsis": "Based on the true story of Manoj Kumar Sharma, who rose from poverty in Chambal to clear the UPSC exam.",
+    "critics": {
+      "sahi": 49,
+      "nahi": 10
+    },
+    "seedAudience": {
+      "sahi": 2163,
+      "nahi": 507
+    },
+    "trending": 95,
+    "poster": {
+      "bg": "#2a4d3a",
+      "fg": "#d9c27a",
+      "motif": 2
+    }
+  },
+  {
+    "id": "laapataa-ladies",
+    "title": "Laapataa Ladies",
+    "type": "movie",
+    "language": "Hindi",
+    "year": 2024,
+    "release": "2024-03-01",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "director": "Kiran Rao",
+    "cast": [
+      "Nitanshi Goel",
+      "Pratibha Ranta",
+      "Sparsh Shrivastava",
+      "Chhaya Kadam",
+      "Ravi Kishan"
+    ],
+    "runtime": "2h 2m",
+    "synopsis": "Two young brides are accidentally swapped on a train in rural India, setting off a gentle, funny search.",
+    "critics": {
+      "sahi": 28,
+      "nahi": 7
+    },
+    "seedAudience": {
+      "sahi": 956,
+      "nahi": 450
+    },
+    "trending": 98,
+    "poster": {
+      "bg": "#3d1f5c",
+      "fg": "#f2b84b",
+      "motif": 3
+    }
+  },
+  {
+    "id": "stree-2",
+    "title": "Stree 2",
+    "type": "movie",
+    "language": "Hindi",
+    "year": 2024,
+    "release": "2024-08-15",
+    "genres": [
+      "Horror",
+      "Comedy"
+    ],
+    "director": "Amar Kaushik",
+    "cast": [
+      "Shraddha Kapoor",
+      "Rajkummar Rao",
+      "Pankaj Tripathi",
+      "Aparshakti Khurana",
+      "Abhishek Banerjee"
+    ],
+    "runtime": "2h 23m",
+    "synopsis": "The town of Chanderi faces a new terror, the headless Sarkata, and turns to Stree for help.",
+    "critics": {
+      "sahi": 40,
+      "nahi": 21
+    },
+    "seedAudience": {
+      "sahi": 946,
+      "nahi": 236
+    },
+    "trending": 99,
+    "poster": {
+      "bg": "#0f4c5c",
+      "fg": "#f6ae2d",
+      "motif": 4
+    }
+  },
+  {
+    "id": "jailer",
+    "title": "Jailer",
+    "type": "movie",
+    "language": "Tamil",
+    "year": 2023,
+    "release": "2023-08-10",
+    "genres": [
+      "Action",
+      "Crime",
+      "Comedy"
+    ],
+    "director": "Nelson Dilipkumar",
+    "cast": [
+      "Rajinikanth",
+      "Ramya Krishnan",
+      "Vinayakan",
+      "Vasanth Ravi",
+      "Yogi Babu"
+    ],
+    "runtime": "2h 45m",
+    "synopsis": "A retired jailer hunts an idol-smuggling gang after his police officer son goes missing.",
+    "critics": {
+      "sahi": 28,
+      "nahi": 6
+    },
+    "seedAudience": {
+      "sahi": 1217,
+      "nahi": 198
+    },
+    "trending": 0,
+    "poster": {
+      "bg": "#5c2a1f",
+      "fg": "#f4d58d",
+      "motif": 5
+    }
+  },
+  {
+    "id": "maharaja",
+    "title": "Maharaja",
+    "type": "movie",
+    "language": "Tamil",
+    "year": 2024,
+    "release": "2024-06-14",
+    "genres": [
+      "Thriller",
+      "Drama"
+    ],
+    "director": "Nithilan Saminathan",
+    "cast": [
+      "Vijay Sethupathi",
+      "Anurag Kashyap",
+      "Mamta Mohandas",
+      "Natty Subramaniam"
+    ],
+    "runtime": "2h 20m",
+    "synopsis": "A barber files a strange police complaint about a stolen dustbin, and the truth behind it slowly unfolds.",
+    "critics": {
+      "sahi": 48,
+      "nahi": 8
+    },
+    "seedAudience": {
+      "sahi": 1199,
+      "nahi": 228
+    },
+    "trending": 97,
+    "poster": {
+      "bg": "#24324a",
+      "fg": "#c8553d",
+      "motif": 0
+    }
+  },
+  {
+    "id": "manjummel-boys",
+    "title": "Manjummel Boys",
+    "type": "movie",
+    "language": "Malayalam",
+    "year": 2024,
+    "release": "2024-02-22",
+    "genres": [
+      "Survival",
+      "Thriller"
+    ],
+    "director": "Chidambaram S. Poduval",
+    "cast": [
+      "Soubin Shahir",
+      "Sreenath Bhasi",
+      "Balu Varghese",
+      "Ganapathi S. Poduval"
+    ],
+    "runtime": "2h 15m",
+    "synopsis": "A group of friends on a trip to Kodaikanal must rescue one of their own who falls into the Guna Caves.",
+    "critics": {
+      "sahi": 45,
+      "nahi": 2
+    },
+    "seedAudience": {
+      "sahi": 2491,
+      "nahi": 187
+    },
+    "trending": 96,
+    "poster": {
+      "bg": "#40531b",
+      "fg": "#f0c75e",
+      "motif": 1
+    }
+  },
+  {
+    "id": "premalu",
+    "title": "Premalu",
+    "type": "movie",
+    "language": "Malayalam",
+    "year": 2024,
+    "release": "2024-02-09",
+    "genres": [
+      "Romance",
+      "Comedy"
+    ],
+    "director": "Girish A. D.",
+    "cast": [
+      "Naslen",
+      "Mamitha Baiju",
+      "Shyam Mohan",
+      "Sangeeth Prathap"
+    ],
+    "runtime": "2h 36m",
+    "synopsis": "A heartbroken graduate moves to Hyderabad and falls for a confident young professional.",
+    "critics": {
+      "sahi": 38,
+      "nahi": 24
+    },
+    "seedAudience": {
+      "sahi": 886,
+      "nahi": 182
+    },
+    "trending": 94,
+    "poster": {
+      "bg": "#7a1f2b",
+      "fg": "#e8a33d",
+      "motif": 2
+    }
+  },
+  {
+    "id": "aavesham",
+    "title": "Aavesham",
+    "type": "movie",
+    "language": "Malayalam",
+    "year": 2024,
+    "release": "2024-04-11",
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "director": "Jithu Madhavan",
+    "cast": [
+      "Fahadh Faasil",
+      "Sajin Gopu",
+      "Hipzster",
+      "Mithun Jai Sankar",
+      "Roshan Shanavas"
+    ],
+    "runtime": "2h 39m",
+    "synopsis": "Three college students in Bengaluru befriend a flamboyant local gangster to settle a score with seniors.",
+    "critics": {
+      "sahi": 41,
+      "nahi": 12
+    },
+    "seedAudience": {
+      "sahi": 2787,
+      "nahi": 147
+    },
+    "trending": 93,
+    "poster": {
+      "bg": "#1d3557",
+      "fg": "#e76f51",
+      "motif": 3
+    }
+  },
+  {
+    "id": "pushpa-2",
+    "title": "Pushpa 2: The Rule",
+    "type": "movie",
+    "language": "Telugu",
+    "year": 2024,
+    "release": "2024-12-05",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "director": "Sukumar",
+    "cast": [
+      "Allu Arjun",
+      "Rashmika Mandanna",
+      "Fahadh Faasil",
+      "Jagapathi Babu"
+    ],
+    "runtime": "3h 20m",
+    "synopsis": "Red sandalwood smuggler Pushpa Raj tightens his grip on the syndicate while an old enemy closes in.",
+    "critics": {
+      "sahi": 27,
+      "nahi": 29
+    },
+    "seedAudience": {
+      "sahi": 625,
+      "nahi": 77
+    },
+    "trending": 100,
+    "poster": {
+      "bg": "#2a4d3a",
+      "fg": "#d9c27a",
+      "motif": 4
+    }
+  },
+  {
+    "id": "kantara",
+    "title": "Kantara",
+    "type": "movie",
+    "language": "Kannada",
+    "year": 2022,
+    "release": "2022-09-30",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Drama"
+    ],
+    "director": "Rishab Shetty",
+    "cast": [
+      "Rishab Shetty",
+      "Sapthami Gowda",
+      "Kishore",
+      "Achyuth Kumar"
+    ],
+    "runtime": "2h 28m",
+    "synopsis": "A village's sacred bond with its forest deity is tested when a forest officer and a landlord's greed collide.",
+    "critics": {
+      "sahi": 38,
+      "nahi": 9
+    },
+    "seedAudience": {
+      "sahi": 426,
+      "nahi": 22
+    },
+    "trending": 0,
+    "poster": {
+      "bg": "#3d1f5c",
+      "fg": "#f2b84b",
+      "motif": 5
+    }
+  },
+  {
+    "id": "777-charlie",
+    "title": "777 Charlie",
+    "type": "movie",
+    "language": "Kannada",
+    "year": 2022,
+    "release": "2022-06-10",
+    "genres": [
+      "Drama",
+      "Adventure"
+    ],
+    "director": "Kiranraj K",
+    "cast": [
+      "Rakshit Shetty",
+      "Sangeetha Sringeri",
+      "Raj B. Shetty",
+      "Danish Sait"
+    ],
+    "runtime": "2h 44m",
+    "synopsis": "A lonely factory worker's life changes when a stray Labrador named Charlie walks into it.",
+    "critics": {
+      "sahi": 59,
+      "nahi": 10
+    },
+    "seedAudience": {
+      "sahi": 2092,
+      "nahi": 428
+    },
+    "trending": 0,
+    "poster": {
+      "bg": "#0f4c5c",
+      "fg": "#f6ae2d",
+      "motif": 0
+    }
+  },
+  {
+    "id": "aparajito",
+    "title": "Aparajito",
+    "type": "movie",
+    "language": "Bengali",
+    "year": 2022,
+    "release": "2022-05-13",
+    "genres": [
+      "Drama",
+      "Biography"
+    ],
+    "director": "Anik Dutta",
+    "cast": [
+      "Jeetu Kamal",
+      "Saayoni Ghosh",
+      "Debashish Roy"
+    ],
+    "runtime": "2h 18m",
+    "synopsis": "A loving recreation of how a young filmmaker made Pather Panchali against every odd.",
+    "critics": {
+      "sahi": 36,
+      "nahi": 23
+    },
+    "seedAudience": {
+      "sahi": 539,
+      "nahi": 126
+    },
+    "trending": 0,
+    "poster": {
+      "bg": "#5c2a1f",
+      "fg": "#f4d58d",
+      "motif": 1
+    }
+  },
+  {
+    "id": "baipan-bhari-deva",
+    "title": "Baipan Bhari Deva",
+    "type": "movie",
+    "language": "Marathi",
+    "year": 2023,
+    "release": "2023-06-30",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "director": "Kedar Shinde",
+    "cast": [
+      "Rohini Hattangadi",
+      "Vandana Gupte",
+      "Sukanya Kulkarni",
+      "Shilpa Navalkar",
+      "Deepa Parab",
+      "Suchitra Bandekar"
+    ],
+    "runtime": "2h 17m",
+    "synopsis": "Six estranged sisters reunite to enter a Mangalagaur dance competition and rediscover themselves.",
+    "critics": {
+      "sahi": 49,
+      "nahi": 16
+    },
+    "seedAudience": {
+      "sahi": 893,
+      "nahi": 78
+    },
+    "trending": 0,
+    "poster": {
+      "bg": "#24324a",
+      "fg": "#c8553d",
+      "motif": 2
+    }
+  },
+  {
+    "id": "panchayat",
+    "title": "Panchayat",
+    "type": "show",
+    "platform": "Prime Video",
+    "language": "Hindi",
+    "year": 2020,
+    "release": "2020-04-03",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "director": "Deepak Kumar Mishra",
+    "cast": [
+      "Jitendra Kumar",
+      "Raghubir Yadav",
+      "Neena Gupta",
+      "Faisal Malik",
+      "Chandan Roy"
+    ],
+    "runtime": "5 seasons",
+    "synopsis": "An engineering graduate reluctantly takes a job as secretary of a panchayat office in a remote village.",
+    "critics": {
+      "sahi": 39,
+      "nahi": 8
+    },
+    "seedAudience": {
+      "sahi": 2258,
+      "nahi": 565
+    },
+    "trending": 92,
+    "poster": {
+      "bg": "#40531b",
+      "fg": "#f0c75e",
+      "motif": 3
+    }
+  },
+  {
+    "id": "scam-1992",
+    "title": "Scam 1992: The Harshad Mehta Story",
+    "type": "show",
+    "platform": "SonyLIV",
+    "language": "Hindi",
+    "year": 2020,
+    "release": "2020-10-09",
+    "genres": [
+      "Drama",
+      "Biography",
+      "Crime"
+    ],
+    "director": "Hansal Mehta",
+    "cast": [
+      "Pratik Gandhi",
+      "Shreya Dhanwanthary",
+      "Hemant Kher",
+      "Anant Mahadevan"
+    ],
+    "runtime": "1 season",
+    "synopsis": "The rise and fall of stockbroker Harshad Mehta and the securities scam that shook India's markets.",
+    "critics": {
+      "sahi": 34,
+      "nahi": 4
+    },
+    "seedAudience": {
+      "sahi": 2635,
+      "nahi": 359
+    },
+    "trending": 0,
+    "poster": {
+      "bg": "#7a1f2b",
+      "fg": "#e8a33d",
+      "motif": 4
+    }
+  },
+  {
+    "id": "the-family-man",
+    "title": "The Family Man",
+    "type": "show",
+    "platform": "Prime Video",
+    "language": "Hindi",
+    "year": 2019,
+    "release": "2019-09-20",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Comedy"
+    ],
+    "director": "Raj & DK",
+    "cast": [
+      "Manoj Bajpayee",
+      "Priyamani",
+      "Sharib Hashmi",
+      "Ashlesha Thakur"
+    ],
+    "runtime": "3 seasons",
+    "synopsis": "A middle-class man secretly works as an intelligence officer while trying to keep his family life afloat.",
+    "critics": {
+      "sahi": 43,
+      "nahi": 9
+    },
+    "seedAudience": {
+      "sahi": 1882,
+      "nahi": 471
+    },
+    "trending": 91,
+    "poster": {
+      "bg": "#1d3557",
+      "fg": "#e76f51",
+      "motif": 5
+    }
+  },
+  {
+    "id": "kota-factory",
+    "title": "Kota Factory",
+    "type": "show",
+    "platform": "Netflix",
+    "language": "Hindi",
+    "year": 2019,
+    "release": "2019-04-16",
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "director": "Raghav Subbu",
+    "cast": [
+      "Jitendra Kumar",
+      "Mayur More",
+      "Ranjan Raj",
+      "Alam Khan",
+      "Ahsaas Channa"
+    ],
+    "runtime": "3 seasons",
+    "synopsis": "Students in Kota, India's coaching capital, chase IIT dreams under the guidance of a beloved teacher.",
+    "critics": {
+      "sahi": 29,
+      "nahi": 3
+    },
+    "seedAudience": {
+      "sahi": 2599,
+      "nahi": 289
+    },
+    "trending": 89,
+    "poster": {
+      "bg": "#2a4d3a",
+      "fg": "#d9c27a",
+      "motif": 0
+    }
+  },
+  {
+    "id": "kerala-crime-files",
+    "title": "Kerala Crime Files",
+    "type": "show",
+    "platform": "JioHotstar",
+    "language": "Malayalam",
+    "year": 2023,
+    "release": "2023-06-23",
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "director": "Ahammed Khabeer",
+    "cast": [
+      "Aju Varghese",
+      "Lal",
+      "Navas Vallikkunnu",
+      "Sanju Sanichen"
+    ],
+    "runtime": "2 seasons",
+    "synopsis": "Two policemen hunt a sex worker's killer with only a fake address to go on.",
+    "critics": {
+      "sahi": 19,
+      "nahi": 11
+    },
+    "seedAudience": {
+      "sahi": 879,
+      "nahi": 562
+    },
+    "trending": 0,
+    "poster": {
+      "bg": "#3d1f5c",
+      "fg": "#f2b84b",
+      "motif": 1
+    }
+  }
+]

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SahiNahi — India's Review Index</title>
+<meta name="description" content="SahiNahi counts critic and audience verdicts for Indian movies and OTT shows. Sahi = fresh, Nahi = rotten. Score = % Sahi.">
+<meta name="theme-color" content="#F6F0E4">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..600&family=Inter:wght@400;500;600;700;800&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap" role="banner">
+  <div class="strap">
+    <span id="dateline"><b>Review Index</b></span>
+    <span class="hide-s" id="strap-langs">Indian films and OTT shows</span>
+    <span class="acct" id="acct"><button type="button" class="acct-btn" id="signin-btn">Sign in</button></span>
+  </div>
+  <div class="mast">
+    <div class="mast-left"><em>Sahi ya nahi?</em> Critics and viewers, each counted into one plain number: the share who said Sahi.</div>
+    <a class="brand" href="#/" aria-label="SahiNahi home">
+      <span class="wordmark" aria-hidden="true"><span class="s">Sahi</span><svg viewBox="0 0 24 24"><use href="#i-sahi"/></svg><svg viewBox="0 0 24 24"><use href="#i-nahi"/></svg><span class="n">Nahi</span></span>
+      <span class="brand-sub"><i></i><span class="deva" lang="hi">सही · नहीं</span><span>India's Review Index</span><i></i></span>
+    </a>
+    <form class="search" role="search" id="search-form">
+      <label class="sr" for="q">Search titles, cast or directors</label>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#17140F" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="#17140F" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <input id="q" type="search" placeholder="Search titles, cast, directors" autocomplete="off" enterkeyhint="search">
+      <kbd aria-hidden="true">/</kbd>
+    </form>
+  </div>
+  <hr class="double">
+</header>
+
+<nav class="filters" aria-label="Filter and sort titles">
+  <div class="wrap">
+    <div class="seg" role="group" aria-label="Type">
+      <button type="button" data-type="" aria-pressed="true">All</button>
+      <button type="button" data-type="movie" aria-pressed="false">Movies</button>
+      <button type="button" data-type="show" aria-pressed="false">Shows</button>
+    </div>
+    <div class="langs" role="group" aria-label="Language" id="langs"></div>
+    <div class="selwrap"><label for="genre">Genre</label><select id="genre"><option value="">All genres</option></select></div>
+    <div class="selwrap"><label for="sort">Sort</label><select id="sort">
+      <option value="trending">Trending</option>
+      <option value="new">Newest</option>
+      <option value="critic">Critic Sahi %</option>
+      <option value="audience">Audience Sahi %</option>
+      <option value="title">Title A–Z</option>
+    </select></div>
+    <button type="button" class="chip cert-chip" id="cert-only" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-cert"/></svg>Certified only</button>
+    <button type="button" class="linkbtn clear-top" id="clear-top" hidden>Clear filters</button>
+  </div>
+</nav>
+
+<main id="main" class="wrap" tabindex="-1">
+  <div id="view" aria-busy="true"><p class="loading">Loading the index…</p></div>
+  <p class="sr" aria-live="polite" id="live"></p>
+</main>
+
+<footer class="wrap site-foot" role="contentinfo">
+  <div class="foot">
+    <div>
+      <h2 class="h4">How the score works</h2>
+      <p>A title's score is the share of reviews that call it <b>Sahi</b> (fresh, positive). Critics and audience are counted separately and never blended. <a href="#/how">How scores work →</a></p>
+    </div>
+    <div class="legend">
+      <h2 class="h4">Key</h2>
+      <span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sahi"/></svg><span><b>Sahi</b> <span class="deva" lang="hi">सही</span>: 60% or more said Sahi</span></span>
+      <span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-nahi"/></svg><span><b>Nahi</b> <span class="deva" lang="hi">नहीं</span>: under 60% said Sahi</span></span>
+    </div>
+    <div>
+      <h2 class="h4"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" class="inl"><use href="#i-cert"/></svg> Certified Sahi</h2>
+      <p id="foot-badge">Critics 85% or higher, audience 80% or higher, and at least 30 critic reviews.</p>
+    </div>
+  </div>
+  <div class="colophon"><span>SahiNahi — prototype. Title facts from public sources; scores are demo data.</span><a href="https://github.com/volcanic-lab-agent/sahinahi" rel="noopener">Source: github.com/volcanic-lab-agent/sahinahi</a></div>
+</footer>
+
+<dialog id="auth" aria-labelledby="auth-title">
+  <form id="auth-form" novalidate>
+    <div class="auth-top">
+      <h2 id="auth-title">Sign in</h2>
+      <button type="button" class="close" id="auth-close" aria-label="Close">Close <span aria-hidden="true">✕</span></button>
+    </div>
+    <p class="auth-why" id="auth-why" hidden></p>
+    <div class="auth-tabs" role="group" aria-label="Account">
+      <button type="button" data-mode="login" aria-pressed="true">Log in</button>
+      <button type="button" data-mode="signup" aria-pressed="false">Sign up</button>
+    </div>
+    <label class="f" for="au-user">Username</label>
+    <input id="au-user" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required maxlength="20" aria-describedby="au-user-hint">
+    <p class="hint" id="au-user-hint">3–20 letters, numbers or _</p>
+    <label class="f" for="au-pass">Password</label>
+    <input id="au-pass" name="password" type="password" autocomplete="current-password" required minlength="8" aria-describedby="au-pass-hint">
+    <p class="hint" id="au-pass-hint">At least 8 characters</p>
+    <p class="auth-err" id="auth-err" role="alert"></p>
+    <button class="submit wide" type="submit" id="auth-go">Log in</button>
+    <p class="auth-switch" id="auth-switch">New here? <button type="button" class="linkbtn" data-mode="signup">Create an account</button></p>
+  </form>
+</dialog>
+
+<svg width="0" height="0" class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-sahi" viewBox="0 0 24 24">
+      <path fill="#EE8A12" d="M12 .8l2.3 2.5 3.3-.8 1 3.2 3.2 1-.8 3.3 2.5 2.3-2.5 2.3.8 3.3-3.2 1-1 3.2-3.3-.8L12 23.2l-2.3-2.5-3.3.8-1-3.2-3.2-1 .8-3.3L.5 12l2.5-2.3-.8-3.3 3.2-1 1-3.2 3.3.8z"/>
+      <circle cx="12" cy="12" r="7.3" fill="none" stroke="#9C4E00" stroke-width=".9" opacity=".55"/>
+      <path d="M8.2 12.3l2.6 2.6 5-5.4" fill="none" stroke="#17140F" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-nahi" viewBox="0 0 24 24">
+      <rect x="4.2" y="4.2" width="15.6" height="15.6" rx="2.4" transform="rotate(45 12 12)" fill="#3E4C7E"/>
+      <rect x="5.9" y="5.9" width="12.2" height="12.2" rx="1.6" transform="rotate(45 12 12)" fill="none" stroke="#C9CFE3" stroke-width=".8" opacity=".7"/>
+      <path d="M8 12h8" stroke="#F6F0E4" stroke-width="2.4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-cert" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="11" fill="#17140F"/>
+      <circle cx="12" cy="12" r="9" fill="none" stroke="#EE8A12" stroke-width="1.4"/>
+      <path fill="#EE8A12" d="M12 5.2l1.6 3.4 3.7.4-2.8 2.5.8 3.7L12 13.3l-3.3 1.9.8-3.7L6.7 9l3.7-.4z"/>
+      <path d="M8.3 17.6h7.4" stroke="#EE8A12" stroke-width="1.4" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
+</body>
+</html>
